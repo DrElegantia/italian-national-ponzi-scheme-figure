@@ -1,0 +1,6 @@
+classe_addetti,imprese_2023,imprese_2024,fonte
+0-9,4387541,4411166,"Eurostat sbs_sc_ovw, ENT_NR, nace_r2 B-S_X_O_S94, size_emp 0-9, geo IT, aggiornamento 30/09/2026"
+10-19,145771,146794,"Eurostat sbs_sc_ovw, ENT_NR, nace_r2 B-S_X_O_S94, size_emp 10-19, geo IT, aggiornamento 30/09/2026"
+20-49,61079,62605,"Eurostat sbs_sc_ovw, ENT_NR, nace_r2 B-S_X_O_S94, size_emp 20-49, geo IT, aggiornamento 30/09/2026"
+50-249,26357,26934,"Eurostat sbs_sc_ovw, ENT_NR, nace_r2 B-S_X_O_S94, size_emp 50-249, geo IT, aggiornamento 30/09/2026"
+GE250,4728,4917,"Eurostat sbs_sc_ovw, ENT_NR, nace_r2 B-S_X_O_S94, size_emp GE250, geo IT, aggiornamento 30/09/2026"

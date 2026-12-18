@@ -1,0 +1,44 @@
+figura,didascalia,png,script
+1,Uscite delle amministrazioni pubbliche (2025),figure/fig_spesa_pa.png,script/fig_spesa_pa.py
+2,Spesa per pensioni in rapporto al PIL (1960-2070),figure/fig_spesa_pil.png,script/fig_nuove5.py
+3,"Anziani, pensioni per anziano e pensione media (1951-2014)",figure/fig_franco_unico.png,script/fig_franco_unico.py
+4,Totale trasferimenti dello Stato (2011-2025),figure/fig01.png,script/fig01.py
+5,Serie storica aliquote contributive (1960-2026),figure/fig02.png,script/fig02.py
+6,Indice di dipendenza degli anziani (2002-2026),figure/fig03.png,script/fig03.py
+7,Tasso di fecondità (1999-2025),figure/fig04.png,script/fig04.py
+8,Pensioni per classe di importo e pensionati per classe di reddito,figure/fig_classi_importo.png,script/fig_nuove5.py
+9,Evoluzione dei trasferimenti dal Bilancio dello Stato per componente,figure/fig05.png,script/fig05.py
+10,Simulazione: andamento dello stipendio,figure/fig_stipendio.png,script/fig_simulazione.py
+11,Numero di prestazioni liquidate per anno (2003-2024),figure/fig07.png,script/fig07.py
+12,Simulazione: speranza di vita e anni coperti dal montante,figure/fig_anni_coperti.png,script/fig_simulazione.py
+13,Simulazione: tasso di sostituzione,figure/fig_tasso_sost.png,script/fig_simulazione.py
+14,Tasso di sostituzione in Europa (2025),figure/fig10.png,script/fig10.py
+15,Pensioni ancora pagate nel 2026: quota non coperta dai contributi,figure/fig_cop_d.png,script/fig_copertura_v2.py
+16,"Parte delle pensioni non coperta dai contributi, per periodo",figure/fig_cop_e.png,script/fig_copertura_v2.py
+17,"Parte delle pensioni non coperta dai contributi, per gestione",figure/fig_cop_f.png,script/fig_copertura_v2.py
+18,PVR per età di pensionamento,figure/fig_pvr.png,script/fig_ridisegnate.py
+19,Reddito medio over 65 rispetto alla popolazione (2023),figure/fig12.png,script/fig12.py
+20,Reddito medio 66-75enni rispetto alla popolazione (2023),figure/fig13.png,script/fig13.py
+21,Pressione fiscale e contributiva (2025),figure/fig14.png,script/fig14.py
+22,Famiglie che arrivano a fine mese con difficoltà (2024),figure/fig15.png,script/fig15.py
+23,Evoluzione del reddito mediano netto (2003-2024),figure/fig16.png,script/fig16.py
+24,Reddito mediano degli over 65 rispetto agli under 65 in Europa,figure/fig_anziani_eu.png,script/fig_anziani_eu.py
+25,Iscritti e cancellati per trasferimento di residenza,figure/fig17.png,script/fig17.py
+26,Speranza di vita a 61 e a 67 anni (1990-2025),figure/fig_speranza_vita.png,script/fig_nuove5.py
+27,TFP a parità di potere d'acquisto (1954-2023),figure/fig18.png,script/fig18.py
+28,Distribuzione imprese per classe dimensionale (2024),figure/fig19.png,script/fig19.py
+29,Fatturato per addetto per classe dimensionale (2024),figure/fig20.png,script/fig20.py
+30,"Produttività e quota occupati (microimprese, 2024)",figure/fig21.png,script/fig21.py
+31,Dirigenti e manager per età in Europa (2025),figure/fig_manager.png,script/fig_nuove5.py
+32,Occupazione femminile per macroregione (2025),figure/fig22.png,script/fig22.py
+33a,Impatto della nascita di un figlio sulle settimane retribuite,figure/fig23a.png,script/fig23_24_split.py
+33b,Impatto della nascita di un figlio sulla retribuzione settimanale,figure/fig23b.png,script/fig23_24_split.py
+34a,Gender pay gap: retribuzione annua,figure/fig24a.png,script/fig23_24_split.py
+34b,Gender pay gap: retribuzione giornaliera,figure/fig24b.png,script/fig23_24_split.py
+35,Espatri laureati e non laureati,figure/fig_espatri.png,script/fig_ridisegnate.py
+36,Quanto guadagna di più un laureato nei paesi dove emigrano gli italiani,figure/fig_premio_laurea.png,script/fig_ridisegnate.py
+37,Spesa per la difesa in rapporto al PIL: dati NATO e conti pubblici (2014-2025),figure/fig_difesa.png,script/fig_nuove5.py
+38,"Dirigenti ex INPDAI: differenza tra pensione contributiva e pensione pagata (INPS, 2015)",figure/fig_pa_inpdai.png,script/fig_porte_aperte.py
+39,"Effetto del ricalcolo contributivo per fondo e categoria (INPS, 2015)",figure/fig_pa_fondi.png,script/fig_porte_aperte.py
+40,Come funziona il ricalcolo con soglia,figure/fig_ricalcolo_esempi.png,script/fig_ricalcolo_soglia.py
+41,Risparmio annuo a regime del ricalcolo per soglia di salvaguardia,figure/fig_ricalcolo_risparmio.png,script/fig_ricalcolo_soglia.py

@@ -1,0 +1,8 @@
+geo,paese,arr_2024,arr_2025,fonte
+ES,Spagna,0.81,0.81,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"
+IT,Italia,0.79,0.8,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"
+FR,Francia,0.61,0.61,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"
+EU27_2020,UE27,0.6,0.6,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"
+PL,Polonia,0.6,0.6,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"
+NL,Paesi Bassi,0.57,0.56,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"
+DE,Germania,0.49,0.48,"Eurostat ilc_pnp3, sex=T, unit=PC, aggiornato 20/10/2026"

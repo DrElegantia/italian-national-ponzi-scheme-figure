@@ -1,0 +1,5 @@
+paese,produttivita_migliaia_2023,produttivita_migliaia_2024,occupati_0_9_2024,occupati_totale_2024,quota_occupati_pct_2024,quota_occupati_pct_2023,fonte
+DE,57.92,57.89,7344777,39312214,18.68,18.58,"Eurostat sbs_sc_ovw, LABPRY_TEUR e EMP_NR, nace_r2 B-S_X_O_S94, size_emp 0-9 e TOTAL; quota = EMP_NR 0-9 / EMP_NR TOTAL; aggiornamento 30/09/2026"
+FR,53.7,54.51,5599282,20963399,26.71,26.99,"Eurostat sbs_sc_ovw, LABPRY_TEUR e EMP_NR, nace_r2 B-S_X_O_S94, size_emp 0-9 e TOTAL; quota = EMP_NR 0-9 / EMP_NR TOTAL; aggiornamento 30/09/2026"
+IT,38.83,40.61,7521150,18833334,39.94,40.83,"Eurostat sbs_sc_ovw, LABPRY_TEUR e EMP_NR, nace_r2 B-S_X_O_S94, size_emp 0-9 e TOTAL; quota = EMP_NR 0-9 / EMP_NR TOTAL; aggiornamento 30/09/2026"
+ES,38.45,42.83,5109033,16246767,31.45,32.8,"Eurostat sbs_sc_ovw, LABPRY_TEUR e EMP_NR, nace_r2 B-S_X_O_S94, size_emp 0-9 e TOTAL; quota = EMP_NR 0-9 / EMP_NR TOTAL; aggiornamento 30/09/2026"

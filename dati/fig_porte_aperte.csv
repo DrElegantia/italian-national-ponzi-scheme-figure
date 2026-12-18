@@ -1,0 +1,82 @@
+gruppo,da,a,quota,immagine_inps,nota
+INPDAI,-60,-50,5,graf1.png,circa 85 mila pensioni dirette (90% della tipologia)
+INPDAI,-50,-40,13,graf1.png,dal 1985
+INPDAI,-40,-30,21,graf1.png,dal 1985
+INPDAI,-30,-20,22,graf1.png,dal 1985
+INPDAI,-20,-10,16,graf1.png,dal 1985
+INPDAI,-10,0,11,graf1.png,dal 1985
+INPDAI,0,10,6,graf1.png,dal 1985
+INPDAI,10,20,4,graf1.png,dal 1985
+INPDAI,20,30,2,graf1.png,dal 1985
+FFSS,-60,-50,2,2.jpg,circa 50 mila pensioni (un terzo della tipologia)
+FFSS,-50,-40,6,2.jpg,2000-2014
+FFSS,-40,-30,19,2.jpg,2000-2014
+FFSS,-30,-20,36,2.jpg,2000-2014
+FFSS,-20,-10,25,2.jpg,2000-2014
+FFSS,-10,0,8,2.jpg,2000-2014
+FFSS,0,10,3,2.jpg,2000-2014
+FFSS,10,20,1,2.jpg,2000-2014
+FFSS,20,30,1,2.jpg,2000-2014
+Telefonici,-60,-50,2,Pensioni_decorrenze_telefonici.png,circa 31 mila pensioni (oltre la metà della tipologia)
+Telefonici,-50,-40,6,Pensioni_decorrenze_telefonici.png,2000-2014
+Telefonici,-40,-30,24,Pensioni_decorrenze_telefonici.png,2000-2014
+Telefonici,-30,-20,55,Pensioni_decorrenze_telefonici.png,2000-2014
+Telefonici,-20,-10,11,Pensioni_decorrenze_telefonici.png,2000-2014
+Telefonici,-10,0,2,Pensioni_decorrenze_telefonici.png,2000-2014
+Telefonici,0,10,1,Pensioni_decorrenze_telefonici.png,classe «maggiore di 0%»: centro posto a +5
+Trasporti,-60,-50,2,tp_differenziale_contr.png,circa 15 mila pensioni (oltre un quarto delle dirette)
+Trasporti,-50,-40,5,tp_differenziale_contr.png,2000-2014
+Trasporti,-40,-30,21,tp_differenziale_contr.png,2000-2014
+Trasporti,-30,-20,32,tp_differenziale_contr.png,2000-2014
+Trasporti,-20,-10,25,tp_differenziale_contr.png,2000-2014
+Trasporti,-10,0,11,tp_differenziale_contr.png,2000-2014
+Trasporti,0,10,4,tp_differenziale_contr.png,classe «maggiore di 0%»: centro posto a +5
+Volo,-70,-60,2,fondo-volo2.png,circa 1.600 pensioni (oltre un terzo delle dirette); classe «oltre -60%»: centro posto a -65
+Volo,-60,-50,15,fondo-volo2.png,2000-2014
+Volo,-50,-40,23,fondo-volo2.png,2000-2014
+Volo,-40,-30,21,fondo-volo2.png,2000-2014
+Volo,-30,-20,23,fondo-volo2.png,2000-2014
+Volo,-20,-10,11,fondo-volo2.png,2000-2014
+Volo,-10,0,3,fondo-volo2.png,2000-2014
+Volo,0,10,1,fondo-volo2.png,2000-2014
+Volo,10,20,1,fondo-volo2.png,classe «maggiore del 10%»: centro posto a +15
+Docenti,-40,-35,5.1,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-35,-30,5.5,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-30,-25,8.0,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-25,-20,9.3,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-20,-15,12.0,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-15,-10,13.6,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-10,-5,13.4,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,-5,0,11.9,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,0,5,7.7,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,5,10,5.0,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,10,15,3.3,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Docenti,15,20,5.2,Docenti_Universitari4.jpg,Docenti universitari 2005-2015
+Magistrati,-40,-35,4.5,magistrati1.png,Magistrati 2005-2015
+Magistrati,-35,-30,3.5,magistrati1.png,Magistrati 2005-2015
+Magistrati,-30,-25,5.4,magistrati1.png,Magistrati 2005-2015
+Magistrati,-25,-20,9.1,magistrati1.png,Magistrati 2005-2015
+Magistrati,-20,-15,10.3,magistrati1.png,Magistrati 2005-2015
+Magistrati,-15,-10,19.2,magistrati1.png,Magistrati 2005-2015
+Magistrati,-10,-5,21.7,magistrati1.png,Magistrati 2005-2015
+Magistrati,-5,0,16.3,magistrati1.png,Magistrati 2005-2015
+Magistrati,0,5,7.4,magistrati1.png,Magistrati 2005-2015
+Magistrati,5,10,2.5,magistrati1.png,Magistrati 2005-2015
+Difesa,-60,-55,1,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-55,-50,18,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-50,-45,53,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-45,-40,19,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-40,-35,6,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-35,-30,2,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-30,-25,1,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Difesa,-25,-20,0,Distrub_num_pensioni_Difesa.png,Difesa e sicurezza 2010-2015
+Commercianti,-70,-60,13,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,-60,-50,19,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,-50,-40,15,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,-40,-30,14,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,-30,-20,13,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,-20,-10,10,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,-10,0,7,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,0,10,5,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,10,20,3,commercianti_2.jpg,Commercianti 2000-2014
+Commercianti,20,30,1,commercianti_2.jpg,Commercianti 2000-2014
