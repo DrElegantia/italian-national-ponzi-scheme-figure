@@ -1,210 +1,210 @@
 figura,serie,x,valore
-d,Dipendenti privati,1981-1994,39.3
-d,Dipendenti pubblici,1981-1994,50.6
+d,Dipendenti privati,1981-1994,39.5
+d,Dipendenti pubblici,1981-1994,50.8
 d,Artigiani,1981-1994,81.7
-d,Commercianti,1981-1994,77.4
-d,Dipendenti privati,1995-2001,21.5
-d,Dipendenti pubblici,1995-2001,25.6
-d,Artigiani,1995-2001,74.6
+d,Commercianti,1981-1994,77.5
+d,Dipendenti privati,1995-2001,21.8
+d,Dipendenti pubblici,1995-2001,26.0
+d,Artigiani,1995-2001,74.7
 d,Commercianti,1995-2001,34.0
-d,Dipendenti privati,2002-2011,12.6
-d,Dipendenti pubblici,2002-2011,18.2
-d,Artigiani,2002-2011,62.1
+d,Dipendenti privati,2002-2011,12.9
+d,Dipendenti pubblici,2002-2011,18.5
+d,Artigiani,2002-2011,62.2
 d,Commercianti,2002-2011,35.5
-d,Dipendenti privati,2012-2018,12.5
-d,Dipendenti pubblici,2012-2018,22.0
-d,Artigiani,2012-2018,49.3
+d,Dipendenti privati,2012-2018,12.7
+d,Dipendenti pubblici,2012-2018,22.2
+d,Artigiani,2012-2018,49.5
 d,Commercianti,2012-2018,32.2
-d,Dipendenti privati,2019-2025,4.4
-d,Dipendenti pubblici,2019-2025,17.2
-d,Artigiani,2019-2025,28.6
+d,Dipendenti privati,2019-2025,4.6
+d,Dipendenti pubblici,2019-2025,17.4
+d,Artigiani,2019-2025,28.8
 d,Commercianti,2019-2025,31.1
-e,Liquidate tra il 1981 e il 1994,1995,50.28
-e,Liquidate tra il 1981 e il 1994,1996,50.24
-e,Liquidate tra il 1981 e il 1994,1997,50.42
-e,Liquidate tra il 1981 e il 1994,1998,49.47
-e,Liquidate tra il 1981 e il 1994,1999,48.69
-e,Liquidate tra il 1981 e il 1994,2000,47.39
-e,Liquidate tra il 1981 e il 1994,2001,46.45
-e,Liquidate tra il 1981 e il 1994,2002,45.67
-e,Liquidate tra il 1981 e il 1994,2003,44.43
-e,Liquidate tra il 1981 e il 1994,2004,43.39
-e,Liquidate tra il 1981 e il 1994,2005,42.19
-e,Liquidate tra il 1981 e il 1994,2006,40.77
-e,Liquidate tra il 1981 e il 1994,2007,39.51
-e,Liquidate tra il 1981 e il 1994,2008,37.71
-e,Liquidate tra il 1981 e il 1994,2009,37.09
-e,Liquidate tra il 1981 e il 1994,2010,35.52
-e,Liquidate tra il 1981 e il 1994,2011,33.88
-e,Liquidate tra il 1981 e il 1994,2012,32.15
-e,Liquidate tra il 1981 e il 1994,2013,30.99
-e,Liquidate tra il 1981 e il 1994,2014,29.69
-e,Liquidate tra il 1981 e il 1994,2015,28.02
-e,Liquidate tra il 1981 e il 1994,2016,26.3
-e,Liquidate tra il 1981 e il 1994,2017,24.3
-e,Liquidate tra il 1981 e il 1994,2018,22.53
-e,Liquidate tra il 1981 e il 1994,2019,20.95
-e,Liquidate tra il 1981 e il 1994,2020,19.31
-e,Liquidate tra il 1981 e il 1994,2021,17.18
-e,Liquidate tra il 1981 e il 1994,2022,14.98
-e,Liquidate tra il 1981 e il 1994,2023,13.7
-e,Liquidate tra il 1981 e il 1994,2024,12.57
-e,Liquidate tra il 1981 e il 1994,2025,11.25
-e,Liquidate dal 1995,1995,2.76
-e,Liquidate dal 1995,1996,8.25
-e,Liquidate dal 1995,1997,13.08
-e,Liquidate dal 1995,1998,15.59
-e,Liquidate dal 1995,1999,18.7
-e,Liquidate dal 1995,2000,20.97
-e,Liquidate dal 1995,2001,23.94
-e,Liquidate dal 1995,2002,26.65
-e,Liquidate dal 1995,2003,30.2
-e,Liquidate dal 1995,2004,33.7
-e,Liquidate dal 1995,2005,36.67
-e,Liquidate dal 1995,2006,40.48
-e,Liquidate dal 1995,2007,44.33
-e,Liquidate dal 1995,2008,47.55
-e,Liquidate dal 1995,2009,50.96
-e,Liquidate dal 1995,2010,53.54
-e,Liquidate dal 1995,2011,55.14
-e,Liquidate dal 1995,2012,56.19
-e,Liquidate dal 1995,2013,57.5
-e,Liquidate dal 1995,2014,58.71
-e,Liquidate dal 1995,2015,60.49
-e,Liquidate dal 1995,2016,61.8
-e,Liquidate dal 1995,2017,62.85
-e,Liquidate dal 1995,2018,64.57
-e,Liquidate dal 1995,2019,66.02
-e,Liquidate dal 1995,2020,67.55
-e,Liquidate dal 1995,2021,66.82
-e,Liquidate dal 1995,2022,64.34
-e,Liquidate dal 1995,2023,65.51
-e,Liquidate dal 1995,2024,66.41
-e,Liquidate dal 1995,2025,66.25
-e,Casse dei professionisti e Fondo clero,1995,0.51
-e,Casse dei professionisti e Fondo clero,1996,0.56
+e,Liquidate tra il 1981 e il 1994,1995,50.5
+e,Liquidate tra il 1981 e il 1994,1996,50.46
+e,Liquidate tra il 1981 e il 1994,1997,50.65
+e,Liquidate tra il 1981 e il 1994,1998,49.69
+e,Liquidate tra il 1981 e il 1994,1999,48.91
+e,Liquidate tra il 1981 e il 1994,2000,47.61
+e,Liquidate tra il 1981 e il 1994,2001,46.66
+e,Liquidate tra il 1981 e il 1994,2002,45.88
+e,Liquidate tra il 1981 e il 1994,2003,44.63
+e,Liquidate tra il 1981 e il 1994,2004,43.58
+e,Liquidate tra il 1981 e il 1994,2005,42.38
+e,Liquidate tra il 1981 e il 1994,2006,40.95
+e,Liquidate tra il 1981 e il 1994,2007,39.69
+e,Liquidate tra il 1981 e il 1994,2008,37.88
+e,Liquidate tra il 1981 e il 1994,2009,37.26
+e,Liquidate tra il 1981 e il 1994,2010,35.68
+e,Liquidate tra il 1981 e il 1994,2011,34.04
+e,Liquidate tra il 1981 e il 1994,2012,32.3
+e,Liquidate tra il 1981 e il 1994,2013,31.13
+e,Liquidate tra il 1981 e il 1994,2014,29.83
+e,Liquidate tra il 1981 e il 1994,2015,28.15
+e,Liquidate tra il 1981 e il 1994,2016,26.42
+e,Liquidate tra il 1981 e il 1994,2017,24.41
+e,Liquidate tra il 1981 e il 1994,2018,22.64
+e,Liquidate tra il 1981 e il 1994,2019,21.04
+e,Liquidate tra il 1981 e il 1994,2020,19.4
+e,Liquidate tra il 1981 e il 1994,2021,17.26
+e,Liquidate tra il 1981 e il 1994,2022,15.05
+e,Liquidate tra il 1981 e il 1994,2023,13.76
+e,Liquidate tra il 1981 e il 1994,2024,12.62
+e,Liquidate tra il 1981 e il 1994,2025,11.3
+e,Liquidate dal 1995,1995,2.77
+e,Liquidate dal 1995,1996,8.29
+e,Liquidate dal 1995,1997,13.15
+e,Liquidate dal 1995,1998,15.68
+e,Liquidate dal 1995,1999,18.81
+e,Liquidate dal 1995,2000,21.1
+e,Liquidate dal 1995,2001,24.08
+e,Liquidate dal 1995,2002,26.8
+e,Liquidate dal 1995,2003,30.38
+e,Liquidate dal 1995,2004,33.9
+e,Liquidate dal 1995,2005,36.88
+e,Liquidate dal 1995,2006,40.7
+e,Liquidate dal 1995,2007,44.57
+e,Liquidate dal 1995,2008,47.8
+e,Liquidate dal 1995,2009,51.23
+e,Liquidate dal 1995,2010,53.82
+e,Liquidate dal 1995,2011,55.43
+e,Liquidate dal 1995,2012,56.48
+e,Liquidate dal 1995,2013,57.8
+e,Liquidate dal 1995,2014,59.02
+e,Liquidate dal 1995,2015,60.81
+e,Liquidate dal 1995,2016,62.13
+e,Liquidate dal 1995,2017,63.19
+e,Liquidate dal 1995,2018,64.92
+e,Liquidate dal 1995,2019,66.37
+e,Liquidate dal 1995,2020,67.92
+e,Liquidate dal 1995,2021,67.19
+e,Liquidate dal 1995,2022,64.7
+e,Liquidate dal 1995,2023,65.88
+e,Liquidate dal 1995,2024,66.78
+e,Liquidate dal 1995,2025,66.64
+e,Casse dei professionisti e Fondo clero,1995,0.52
+e,Casse dei professionisti e Fondo clero,1996,0.57
 e,Casse dei professionisti e Fondo clero,1997,0.61
 e,Casse dei professionisti e Fondo clero,1998,0.61
 e,Casse dei professionisti e Fondo clero,1999,0.65
-e,Casse dei professionisti e Fondo clero,2000,0.67
-e,Casse dei professionisti e Fondo clero,2001,0.7
+e,Casse dei professionisti e Fondo clero,2000,0.68
+e,Casse dei professionisti e Fondo clero,2001,0.71
 e,Casse dei professionisti e Fondo clero,2002,0.75
 e,Casse dei professionisti e Fondo clero,2003,0.78
-e,Casse dei professionisti e Fondo clero,2004,0.82
-e,Casse dei professionisti e Fondo clero,2005,0.87
-e,Casse dei professionisti e Fondo clero,2006,0.92
+e,Casse dei professionisti e Fondo clero,2004,0.83
+e,Casse dei professionisti e Fondo clero,2005,0.88
+e,Casse dei professionisti e Fondo clero,2006,0.93
 e,Casse dei professionisti e Fondo clero,2007,0.97
-e,Casse dei professionisti e Fondo clero,2008,0.99
-e,Casse dei professionisti e Fondo clero,2009,1.05
-e,Casse dei professionisti e Fondo clero,2010,1.09
-e,Casse dei professionisti e Fondo clero,2011,1.12
+e,Casse dei professionisti e Fondo clero,2008,1.0
+e,Casse dei professionisti e Fondo clero,2009,1.06
+e,Casse dei professionisti e Fondo clero,2010,1.1
+e,Casse dei professionisti e Fondo clero,2011,1.13
 e,Casse dei professionisti e Fondo clero,2012,1.18
-e,Casse dei professionisti e Fondo clero,2013,1.25
+e,Casse dei professionisti e Fondo clero,2013,1.26
 e,Casse dei professionisti e Fondo clero,2014,1.34
 e,Casse dei professionisti e Fondo clero,2015,1.4
 e,Casse dei professionisti e Fondo clero,2016,1.47
-e,Casse dei professionisti e Fondo clero,2017,1.51
+e,Casse dei professionisti e Fondo clero,2017,1.52
 e,Casse dei professionisti e Fondo clero,2018,1.58
-e,Casse dei professionisti e Fondo clero,2019,1.69
-e,Casse dei professionisti e Fondo clero,2020,1.78
-e,Casse dei professionisti e Fondo clero,2021,1.88
-e,Casse dei professionisti e Fondo clero,2022,1.87
-e,Casse dei professionisti e Fondo clero,2023,1.99
-e,Casse dei professionisti e Fondo clero,2024,2.17
-e,Casse dei professionisti e Fondo clero,2025,2.14
-f,Dipendenti privati,1995,32.13
-f,Dipendenti privati,1996,33.68
-f,Dipendenti privati,1997,35.34
-f,Dipendenti privati,1998,36.09
-f,Dipendenti privati,1999,36.84
-f,Dipendenti privati,2000,36.79
-f,Dipendenti privati,2001,37.41
-f,Dipendenti privati,2002,38.01
-f,Dipendenti privati,2003,38.39
-f,Dipendenti privati,2004,39.1
-f,Dipendenti privati,2005,39.05
-f,Dipendenti privati,2006,39.34
-f,Dipendenti privati,2007,39.48
-f,Dipendenti privati,2008,39.41
-f,Dipendenti privati,2009,40.2
-f,Dipendenti privati,2010,39.9
-f,Dipendenti privati,2011,39.37
-f,Dipendenti privati,2012,38.67
-f,Dipendenti privati,2013,38.4
-f,Dipendenti privati,2014,38.13
-f,Dipendenti privati,2015,37.7
-f,Dipendenti privati,2016,37.11
-f,Dipendenti privati,2017,36.31
-f,Dipendenti privati,2018,35.66
-f,Dipendenti privati,2019,35.02
-f,Dipendenti privati,2020,34.47
-f,Dipendenti privati,2021,32.73
-f,Dipendenti privati,2022,30.43
-f,Dipendenti privati,2023,30.08
-f,Dipendenti privati,2024,29.4
-f,Dipendenti privati,2025,28.58
-f,Dipendenti pubblici,1995,10.08
-f,Dipendenti pubblici,1996,11.38
-f,Dipendenti pubblici,1997,12.94
-f,Dipendenti pubblici,1998,13.4
-f,Dipendenti pubblici,1999,14.04
-f,Dipendenti pubblici,2000,14.4
-f,Dipendenti pubblici,2001,14.75
-f,Dipendenti pubblici,2002,15.18
-f,Dipendenti pubblici,2003,15.62
-f,Dipendenti pubblici,2004,16.1
-f,Dipendenti pubblici,2005,16.54
-f,Dipendenti pubblici,2006,17.39
-f,Dipendenti pubblici,2007,18.67
-f,Dipendenti pubblici,2008,19.16
-f,Dipendenti pubblici,2009,20.54
-f,Dipendenti pubblici,2010,21.16
-f,Dipendenti pubblici,2011,21.72
-f,Dipendenti pubblici,2012,21.91
-f,Dipendenti pubblici,2013,21.82
-f,Dipendenti pubblici,2014,21.82
-f,Dipendenti pubblici,2015,22.2
-f,Dipendenti pubblici,2016,22.44
-f,Dipendenti pubblici,2017,22.34
-f,Dipendenti pubblici,2018,22.85
-f,Dipendenti pubblici,2019,23.26
-f,Dipendenti pubblici,2020,23.58
-f,Dipendenti pubblici,2021,23.07
-f,Dipendenti pubblici,2022,21.68
-f,Dipendenti pubblici,2023,22.01
-f,Dipendenti pubblici,2024,22.88
-f,Dipendenti pubblici,2025,22.77
-f,Artigiani,1995,3.89
+e,Casse dei professionisti e Fondo clero,2019,1.7
+e,Casse dei professionisti e Fondo clero,2020,1.79
+e,Casse dei professionisti e Fondo clero,2021,1.89
+e,Casse dei professionisti e Fondo clero,2022,1.88
+e,Casse dei professionisti e Fondo clero,2023,2.0
+e,Casse dei professionisti e Fondo clero,2024,2.18
+e,Casse dei professionisti e Fondo clero,2025,2.15
+f,Dipendenti privati,1995,32.32
+f,Dipendenti privati,1996,33.89
+f,Dipendenti privati,1997,35.55
+f,Dipendenti privati,1998,36.32
+f,Dipendenti privati,1999,37.08
+f,Dipendenti privati,2000,37.02
+f,Dipendenti privati,2001,37.65
+f,Dipendenti privati,2002,38.26
+f,Dipendenti privati,2003,38.64
+f,Dipendenti privati,2004,39.36
+f,Dipendenti privati,2005,39.32
+f,Dipendenti privati,2006,39.62
+f,Dipendenti privati,2007,39.75
+f,Dipendenti privati,2008,39.68
+f,Dipendenti privati,2009,40.48
+f,Dipendenti privati,2010,40.17
+f,Dipendenti privati,2011,39.64
+f,Dipendenti privati,2012,38.94
+f,Dipendenti privati,2013,38.67
+f,Dipendenti privati,2014,38.4
+f,Dipendenti privati,2015,37.97
+f,Dipendenti privati,2016,37.38
+f,Dipendenti privati,2017,36.57
+f,Dipendenti privati,2018,35.93
+f,Dipendenti privati,2019,35.29
+f,Dipendenti privati,2020,34.74
+f,Dipendenti privati,2021,32.99
+f,Dipendenti privati,2022,30.67
+f,Dipendenti privati,2023,30.33
+f,Dipendenti privati,2024,29.65
+f,Dipendenti privati,2025,28.83
+f,Dipendenti pubblici,1995,10.12
+f,Dipendenti pubblici,1996,11.44
+f,Dipendenti pubblici,1997,13.01
+f,Dipendenti pubblici,1998,13.48
+f,Dipendenti pubblici,1999,14.12
+f,Dipendenti pubblici,2000,14.49
+f,Dipendenti pubblici,2001,14.84
+f,Dipendenti pubblici,2002,15.28
+f,Dipendenti pubblici,2003,15.73
+f,Dipendenti pubblici,2004,16.21
+f,Dipendenti pubblici,2005,16.66
+f,Dipendenti pubblici,2006,17.51
+f,Dipendenti pubblici,2007,18.8
+f,Dipendenti pubblici,2008,19.3
+f,Dipendenti pubblici,2009,20.68
+f,Dipendenti pubblici,2010,21.3
+f,Dipendenti pubblici,2011,21.87
+f,Dipendenti pubblici,2012,22.05
+f,Dipendenti pubblici,2013,21.97
+f,Dipendenti pubblici,2014,21.96
+f,Dipendenti pubblici,2015,22.36
+f,Dipendenti pubblici,2016,22.6
+f,Dipendenti pubblici,2017,22.49
+f,Dipendenti pubblici,2018,23.01
+f,Dipendenti pubblici,2019,23.43
+f,Dipendenti pubblici,2020,23.74
+f,Dipendenti pubblici,2021,23.24
+f,Dipendenti pubblici,2022,21.83
+f,Dipendenti pubblici,2023,22.16
+f,Dipendenti pubblici,2024,23.05
+f,Dipendenti pubblici,2025,22.93
+f,Artigiani,1995,3.9
 f,Artigiani,1996,5.24
-f,Artigiani,1997,6.04
-f,Artigiani,1998,6.18
+f,Artigiani,1997,6.05
+f,Artigiani,1998,6.19
 f,Artigiani,1999,6.65
-f,Artigiani,2000,6.98
-f,Artigiani,2001,7.5
+f,Artigiani,2000,6.99
+f,Artigiani,2001,7.51
 f,Artigiani,2002,7.95
 f,Artigiani,2003,8.71
-f,Artigiani,2004,9.37
-f,Artigiani,2005,10.1
-f,Artigiani,2006,10.76
-f,Artigiani,2007,11.4
-f,Artigiani,2008,11.98
-f,Artigiani,2009,12.33
-f,Artigiani,2010,12.75
-f,Artigiani,2011,12.96
-f,Artigiani,2012,12.8
-f,Artigiani,2013,13.1
-f,Artigiani,2014,13.22
-f,Artigiani,2015,13.39
-f,Artigiani,2016,13.48
-f,Artigiani,2017,13.57
-f,Artigiani,2018,13.71
-f,Artigiani,2019,13.82
-f,Artigiani,2020,13.93
-f,Artigiani,2021,13.64
-f,Artigiani,2022,13.15
-f,Artigiani,2023,13.11
-f,Artigiani,2024,12.89
-f,Artigiani,2025,12.62
+f,Artigiani,2004,9.38
+f,Artigiani,2005,10.11
+f,Artigiani,2006,10.77
+f,Artigiani,2007,11.41
+f,Artigiani,2008,11.99
+f,Artigiani,2009,12.34
+f,Artigiani,2010,12.76
+f,Artigiani,2011,12.97
+f,Artigiani,2012,12.81
+f,Artigiani,2013,13.11
+f,Artigiani,2014,13.23
+f,Artigiani,2015,13.41
+f,Artigiani,2016,13.5
+f,Artigiani,2017,13.59
+f,Artigiani,2018,13.72
+f,Artigiani,2019,13.84
+f,Artigiani,2020,13.94
+f,Artigiani,2021,13.66
+f,Artigiani,2022,13.17
+f,Artigiani,2023,13.12
+f,Artigiani,2024,12.91
+f,Artigiani,2025,12.64
 f,Commercianti,1995,2.86
 f,Commercianti,1996,3.19
 f,Commercianti,1997,3.46
@@ -216,85 +216,85 @@ f,Commercianti,2002,4.34
 f,Commercianti,2003,4.67
 f,Commercianti,2004,4.99
 f,Commercianti,2005,5.36
-f,Commercianti,2006,5.69
+f,Commercianti,2006,5.7
 f,Commercianti,2007,6.04
 f,Commercianti,2008,6.32
-f,Commercianti,2009,6.5
+f,Commercianti,2009,6.51
 f,Commercianti,2010,6.73
 f,Commercianti,2011,6.83
 f,Commercianti,2012,6.78
 f,Commercianti,2013,6.93
 f,Commercianti,2014,7.01
-f,Commercianti,2015,7.03
+f,Commercianti,2015,7.04
 f,Commercianti,2016,7.05
 f,Commercianti,2017,7.09
 f,Commercianti,2018,7.18
 f,Commercianti,2019,7.31
 f,Commercianti,2020,7.48
 f,Commercianti,2021,7.46
-f,Commercianti,2022,7.3
+f,Commercianti,2022,7.31
 f,Commercianti,2023,7.45
 f,Commercianti,2024,7.5
 f,Commercianti,2025,7.53
 f,Coltivatori diretti,1995,4.13
 f,Coltivatori diretti,1996,5.05
-f,Coltivatori diretti,1997,5.78
-f,Coltivatori diretti,1998,5.93
-f,Coltivatori diretti,1999,6.18
-f,Coltivatori diretti,2000,6.34
-f,Coltivatori diretti,2001,6.62
-f,Coltivatori diretti,2002,6.91
-f,Coltivatori diretti,2003,7.3
-f,Coltivatori diretti,2004,7.61
-f,Coltivatori diretti,2005,7.87
-f,Coltivatori diretti,2006,8.12
-f,Coltivatori diretti,2007,8.32
-f,Coltivatori diretti,2008,8.46
-f,Coltivatori diretti,2009,8.54
-f,Coltivatori diretti,2010,8.58
-f,Coltivatori diretti,2011,8.22
-f,Coltivatori diretti,2012,8.25
-f,Coltivatori diretti,2013,8.32
-f,Coltivatori diretti,2014,8.29
-f,Coltivatori diretti,2015,8.23
-f,Coltivatori diretti,2016,8.07
-f,Coltivatori diretti,2017,7.9
-f,Coltivatori diretti,2018,7.76
-f,Coltivatori diretti,2019,7.61
+f,Coltivatori diretti,1997,5.79
+f,Coltivatori diretti,1998,5.94
+f,Coltivatori diretti,1999,6.19
+f,Coltivatori diretti,2000,6.35
+f,Coltivatori diretti,2001,6.63
+f,Coltivatori diretti,2002,6.92
+f,Coltivatori diretti,2003,7.31
+f,Coltivatori diretti,2004,7.62
+f,Coltivatori diretti,2005,7.88
+f,Coltivatori diretti,2006,8.13
+f,Coltivatori diretti,2007,8.33
+f,Coltivatori diretti,2008,8.47
+f,Coltivatori diretti,2009,8.55
+f,Coltivatori diretti,2010,8.59
+f,Coltivatori diretti,2011,8.23
+f,Coltivatori diretti,2012,8.26
+f,Coltivatori diretti,2013,8.33
+f,Coltivatori diretti,2014,8.3
+f,Coltivatori diretti,2015,8.24
+f,Coltivatori diretti,2016,8.08
+f,Coltivatori diretti,2017,7.91
+f,Coltivatori diretti,2018,7.77
+f,Coltivatori diretti,2019,7.62
 f,Coltivatori diretti,2020,7.46
-f,Coltivatori diretti,2021,7.15
-f,Coltivatori diretti,2022,6.81
-f,Coltivatori diretti,2023,6.61
-f,Coltivatori diretti,2024,6.34
-f,Coltivatori diretti,2025,6.04
-f,Casse dei professionisti e Fondo clero,1995,0.46
+f,Coltivatori diretti,2021,7.16
+f,Coltivatori diretti,2022,6.82
+f,Coltivatori diretti,2023,6.62
+f,Coltivatori diretti,2024,6.35
+f,Coltivatori diretti,2025,6.05
+f,Casse dei professionisti e Fondo clero,1995,0.47
 f,Casse dei professionisti e Fondo clero,1996,0.51
-f,Casse dei professionisti e Fondo clero,1997,0.54
+f,Casse dei professionisti e Fondo clero,1997,0.55
 f,Casse dei professionisti e Fondo clero,1998,0.54
 f,Casse dei professionisti e Fondo clero,1999,0.59
 f,Casse dei professionisti e Fondo clero,2000,0.61
-f,Casse dei professionisti e Fondo clero,2001,0.64
-f,Casse dei professionisti e Fondo clero,2002,0.68
-f,Casse dei professionisti e Fondo clero,2003,0.71
+f,Casse dei professionisti e Fondo clero,2001,0.65
+f,Casse dei professionisti e Fondo clero,2002,0.69
+f,Casse dei professionisti e Fondo clero,2003,0.72
 f,Casse dei professionisti e Fondo clero,2004,0.76
 f,Casse dei professionisti e Fondo clero,2005,0.81
 f,Casse dei professionisti e Fondo clero,2006,0.86
-f,Casse dei professionisti e Fondo clero,2007,0.9
+f,Casse dei professionisti e Fondo clero,2007,0.91
 f,Casse dei professionisti e Fondo clero,2008,0.93
 f,Casse dei professionisti e Fondo clero,2009,0.99
-f,Casse dei professionisti e Fondo clero,2010,1.03
+f,Casse dei professionisti e Fondo clero,2010,1.04
 f,Casse dei professionisti e Fondo clero,2011,1.06
-f,Casse dei professionisti e Fondo clero,2012,1.11
-f,Casse dei professionisti e Fondo clero,2013,1.19
-f,Casse dei professionisti e Fondo clero,2014,1.27
-f,Casse dei professionisti e Fondo clero,2015,1.33
+f,Casse dei professionisti e Fondo clero,2012,1.12
+f,Casse dei professionisti e Fondo clero,2013,1.2
+f,Casse dei professionisti e Fondo clero,2014,1.28
+f,Casse dei professionisti e Fondo clero,2015,1.34
 f,Casse dei professionisti e Fondo clero,2016,1.41
-f,Casse dei professionisti e Fondo clero,2017,1.45
-f,Casse dei professionisti e Fondo clero,2018,1.52
+f,Casse dei professionisti e Fondo clero,2017,1.46
+f,Casse dei professionisti e Fondo clero,2018,1.53
 f,Casse dei professionisti e Fondo clero,2019,1.63
-f,Casse dei professionisti e Fondo clero,2020,1.73
-f,Casse dei professionisti e Fondo clero,2021,1.83
+f,Casse dei professionisti e Fondo clero,2020,1.74
+f,Casse dei professionisti e Fondo clero,2021,1.84
 f,Casse dei professionisti e Fondo clero,2022,1.83
-f,Casse dei professionisti e Fondo clero,2023,1.94
-f,Casse dei professionisti e Fondo clero,2024,2.12
-f,Casse dei professionisti e Fondo clero,2025,2.09
+f,Casse dei professionisti e Fondo clero,2023,1.95
+f,Casse dei professionisti e Fondo clero,2024,2.13
+f,Casse dei professionisti e Fondo clero,2025,2.1
