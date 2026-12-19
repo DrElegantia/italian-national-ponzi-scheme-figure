@@ -1,0 +1,311 @@
+figura,canale,serie,anno,valore
+G,Anticipate,Dipendenti privati,1995,47.78
+G,Anticipate,Dipendenti privati,1996,45.61
+G,Anticipate,Dipendenti privati,1997,41.78
+G,Anticipate,Dipendenti privati,1998,41.13
+G,Anticipate,Dipendenti privati,1999,38.01
+G,Anticipate,Dipendenti privati,2000,34.33
+G,Anticipate,Dipendenti privati,2001,34.97
+G,Anticipate,Dipendenti privati,2002,35.88
+G,Anticipate,Dipendenti privati,2003,34.38
+G,Anticipate,Dipendenti privati,2004,34.88
+G,Anticipate,Dipendenti privati,2005,27.41
+G,Anticipate,Dipendenti privati,2006,31.48
+G,Anticipate,Dipendenti privati,2007,27.35
+G,Anticipate,Dipendenti privati,2008,29.82
+G,Anticipate,Dipendenti privati,2009,26.86
+G,Anticipate,Dipendenti privati,2010,29.85
+G,Anticipate,Dipendenti privati,2011,29.9
+G,Anticipate,Dipendenti privati,2012,32.86
+G,Anticipate,Dipendenti privati,2013,34.07
+G,Anticipate,Dipendenti privati,2014,36.11
+G,Anticipate,Dipendenti privati,2015,33.87
+G,Anticipate,Dipendenti privati,2016,30.74
+G,Anticipate,Dipendenti privati,2017,29.31
+G,Anticipate,Dipendenti privati,2018,29.87
+G,Anticipate,Dipendenti privati,2019,24.28
+G,Anticipate,Dipendenti privati,2020,24.87
+G,Anticipate,Dipendenti privati,2021,21.47
+G,Anticipate,Dipendenti privati,2022,22.24
+G,Anticipate,Dipendenti privati,2023,25.24
+G,Anticipate,Dipendenti privati,2024,26.71
+G,Anticipate,Dipendenti privati,2025,25.52
+G,Anticipate,Fondi speciali,1995,33.99
+G,Anticipate,Fondi speciali,1996,29.27
+G,Anticipate,Fondi speciali,1997,30.01
+G,Anticipate,Fondi speciali,1998,29.07
+G,Anticipate,Fondi speciali,1999,28.9
+G,Anticipate,Fondi speciali,2000,28.73
+G,Anticipate,Fondi speciali,2001,29.76
+G,Anticipate,Fondi speciali,2002,30.39
+G,Anticipate,Fondi speciali,2003,28.9
+G,Anticipate,Fondi speciali,2004,29.22
+G,Anticipate,Fondi speciali,2005,26.85
+G,Anticipate,Fondi speciali,2006,27.93
+G,Anticipate,Fondi speciali,2007,28.09
+G,Anticipate,Fondi speciali,2008,28.25
+G,Anticipate,Fondi speciali,2009,28.58
+G,Anticipate,Fondi speciali,2010,23.42
+G,Anticipate,Fondi speciali,2011,23.08
+G,Anticipate,Fondi speciali,2012,25.1
+G,Anticipate,Fondi speciali,2013,25.19
+G,Anticipate,Fondi speciali,2014,25.74
+G,Anticipate,Fondi speciali,2015,25.36
+G,Anticipate,Fondi speciali,2016,23.09
+G,Anticipate,Fondi speciali,2017,21.87
+G,Anticipate,Fondi speciali,2018,22.03
+G,Anticipate,Fondi speciali,2019,21.3
+G,Anticipate,Fondi speciali,2020,22.14
+G,Anticipate,Fondi speciali,2021,21.01
+G,Anticipate,Fondi speciali,2022,20.64
+G,Anticipate,Fondi speciali,2023,24.6
+G,Anticipate,Fondi speciali,2024,28.29
+G,Anticipate,Fondi speciali,2025,27.42
+G,Anticipate,Artigiani,1995,84.85
+G,Anticipate,Artigiani,1996,84.33
+G,Anticipate,Artigiani,1997,83.17
+G,Anticipate,Artigiani,1998,80.79
+G,Anticipate,Artigiani,1999,79.01
+G,Anticipate,Artigiani,2000,78.24
+G,Anticipate,Artigiani,2001,78.03
+G,Anticipate,Artigiani,2002,78.22
+G,Anticipate,Artigiani,2003,77.13
+G,Anticipate,Artigiani,2004,75.95
+G,Anticipate,Artigiani,2005,74.85
+G,Anticipate,Artigiani,2006,73.64
+G,Anticipate,Artigiani,2007,72.92
+G,Anticipate,Artigiani,2008,71.95
+G,Anticipate,Artigiani,2009,72.09
+G,Anticipate,Artigiani,2010,69.55
+G,Anticipate,Artigiani,2011,69.71
+G,Anticipate,Artigiani,2012,67.84
+G,Anticipate,Artigiani,2013,68.46
+G,Anticipate,Artigiani,2014,67.09
+G,Anticipate,Artigiani,2015,66.33
+G,Anticipate,Artigiani,2016,64.26
+G,Anticipate,Artigiani,2017,62.48
+G,Anticipate,Artigiani,2018,61.7
+G,Anticipate,Artigiani,2019,58.11
+G,Anticipate,Artigiani,2020,57.32
+G,Anticipate,Artigiani,2021,42.56
+G,Anticipate,Artigiani,2022,41.34
+G,Anticipate,Artigiani,2023,42.24
+G,Anticipate,Artigiani,2024,43.49
+G,Anticipate,Artigiani,2025,41.5
+G,Anticipate,Commercianti,1995,48.59
+G,Anticipate,Commercianti,1996,46.71
+G,Anticipate,Commercianti,1997,46.36
+G,Anticipate,Commercianti,1998,44.95
+G,Anticipate,Commercianti,1999,44.93
+G,Anticipate,Commercianti,2000,45.37
+G,Anticipate,Commercianti,2001,45.97
+G,Anticipate,Commercianti,2002,46.7
+G,Anticipate,Commercianti,2003,47.03
+G,Anticipate,Commercianti,2004,46.92
+G,Anticipate,Commercianti,2005,47.13
+G,Anticipate,Commercianti,2006,47.3
+G,Anticipate,Commercianti,2007,48.04
+G,Anticipate,Commercianti,2008,48.35
+G,Anticipate,Commercianti,2009,48.74
+G,Anticipate,Commercianti,2010,43.94
+G,Anticipate,Commercianti,2011,44.23
+G,Anticipate,Commercianti,2012,44.13
+G,Anticipate,Commercianti,2013,44.16
+G,Anticipate,Commercianti,2014,44.57
+G,Anticipate,Commercianti,2015,44.72
+G,Anticipate,Commercianti,2016,43.7
+G,Anticipate,Commercianti,2017,43.75
+G,Anticipate,Commercianti,2018,43.62
+G,Anticipate,Commercianti,2019,42.93
+G,Anticipate,Commercianti,2020,43.38
+G,Anticipate,Commercianti,2021,42.67
+G,Anticipate,Commercianti,2022,42.28
+G,Anticipate,Commercianti,2023,43.13
+G,Anticipate,Commercianti,2024,43.9
+G,Anticipate,Commercianti,2025,43.59
+G,Vecchiaia,Dipendenti privati,1995,34.83
+G,Vecchiaia,Dipendenti privati,1996,31.38
+G,Vecchiaia,Dipendenti privati,1997,28.23
+G,Vecchiaia,Dipendenti privati,1998,25.42
+G,Vecchiaia,Dipendenti privati,1999,20.34
+G,Vecchiaia,Dipendenti privati,2000,15.66
+G,Vecchiaia,Dipendenti privati,2001,17.91
+G,Vecchiaia,Dipendenti privati,2002,16.47
+G,Vecchiaia,Dipendenti privati,2003,15.92
+G,Vecchiaia,Dipendenti privati,2004,15.66
+G,Vecchiaia,Dipendenti privati,2005,15.5
+G,Vecchiaia,Dipendenti privati,2006,18.86
+G,Vecchiaia,Dipendenti privati,2007,20.35
+G,Vecchiaia,Dipendenti privati,2008,20.65
+G,Vecchiaia,Dipendenti privati,2009,23.43
+G,Vecchiaia,Dipendenti privati,2010,19.76
+G,Vecchiaia,Dipendenti privati,2011,20.48
+G,Vecchiaia,Dipendenti privati,2012,20.23
+G,Vecchiaia,Dipendenti privati,2013,15.51
+G,Vecchiaia,Dipendenti privati,2014,13.24
+G,Vecchiaia,Dipendenti privati,2015,14.55
+G,Vecchiaia,Dipendenti privati,2016,12.16
+G,Vecchiaia,Dipendenti privati,2017,12.08
+G,Vecchiaia,Dipendenti privati,2018,7.99
+G,Vecchiaia,Dipendenti privati,2019,8.02
+G,Vecchiaia,Dipendenti privati,2020,9.66
+G,Vecchiaia,Dipendenti privati,2021,7.73
+G,Vecchiaia,Dipendenti privati,2022,6.87
+G,Vecchiaia,Dipendenti privati,2023,8.44
+G,Vecchiaia,Dipendenti privati,2024,9.7
+G,Vecchiaia,Dipendenti privati,2025,9.21
+G,Vecchiaia,Fondi speciali,1995,34.91
+G,Vecchiaia,Fondi speciali,1996,30.25
+G,Vecchiaia,Fondi speciali,1997,35.57
+G,Vecchiaia,Fondi speciali,1998,27.54
+G,Vecchiaia,Fondi speciali,1999,27.3
+G,Vecchiaia,Fondi speciali,2000,26.86
+G,Vecchiaia,Fondi speciali,2001,30.72
+G,Vecchiaia,Fondi speciali,2002,28.21
+G,Vecchiaia,Fondi speciali,2003,26.89
+G,Vecchiaia,Fondi speciali,2004,28.29
+G,Vecchiaia,Fondi speciali,2005,27.01
+G,Vecchiaia,Fondi speciali,2006,27.23
+G,Vecchiaia,Fondi speciali,2007,27.94
+G,Vecchiaia,Fondi speciali,2008,28.77
+G,Vecchiaia,Fondi speciali,2009,29.33
+G,Vecchiaia,Fondi speciali,2010,23.07
+G,Vecchiaia,Fondi speciali,2011,23.76
+G,Vecchiaia,Fondi speciali,2012,24.23
+G,Vecchiaia,Fondi speciali,2013,24.46
+G,Vecchiaia,Fondi speciali,2014,24.21
+G,Vecchiaia,Fondi speciali,2015,25.8
+G,Vecchiaia,Fondi speciali,2016,23.84
+G,Vecchiaia,Fondi speciali,2017,22.73
+G,Vecchiaia,Fondi speciali,2018,22.34
+G,Vecchiaia,Fondi speciali,2019,21.34
+G,Vecchiaia,Fondi speciali,2020,20.53
+G,Vecchiaia,Fondi speciali,2021,18.98
+G,Vecchiaia,Fondi speciali,2022,17.68
+G,Vecchiaia,Fondi speciali,2023,21.97
+G,Vecchiaia,Fondi speciali,2024,27.05
+G,Vecchiaia,Fondi speciali,2025,25.02
+G,Vecchiaia,Artigiani,1995,74.96
+G,Vecchiaia,Artigiani,1996,74.23
+G,Vecchiaia,Artigiani,1997,72.93
+G,Vecchiaia,Artigiani,1998,70.87
+G,Vecchiaia,Artigiani,1999,68.95
+G,Vecchiaia,Artigiani,2000,67.01
+G,Vecchiaia,Artigiani,2001,65.49
+G,Vecchiaia,Artigiani,2002,65.19
+G,Vecchiaia,Artigiani,2003,63.8
+G,Vecchiaia,Artigiani,2004,62.15
+G,Vecchiaia,Artigiani,2005,53.49
+G,Vecchiaia,Artigiani,2006,51.82
+G,Vecchiaia,Artigiani,2007,50.73
+G,Vecchiaia,Artigiani,2008,48.54
+G,Vecchiaia,Artigiani,2009,48.17
+G,Vecchiaia,Artigiani,2010,44.86
+G,Vecchiaia,Artigiani,2011,44.62
+G,Vecchiaia,Artigiani,2012,41.9
+G,Vecchiaia,Artigiani,2013,40.65
+G,Vecchiaia,Artigiani,2014,37.81
+G,Vecchiaia,Artigiani,2015,37.26
+G,Vecchiaia,Artigiani,2016,34.62
+G,Vecchiaia,Artigiani,2017,34.63
+G,Vecchiaia,Artigiani,2018,33.43
+G,Vecchiaia,Artigiani,2019,30.15
+G,Vecchiaia,Artigiani,2020,28.42
+G,Vecchiaia,Artigiani,2021,25.35
+G,Vecchiaia,Artigiani,2022,23.25
+G,Vecchiaia,Artigiani,2023,23.19
+G,Vecchiaia,Artigiani,2024,22.32
+G,Vecchiaia,Artigiani,2025,19.26
+G,Vecchiaia,Commercianti,1995,43.81
+G,Vecchiaia,Commercianti,1996,43.82
+G,Vecchiaia,Commercianti,1997,44.16
+G,Vecchiaia,Commercianti,1998,44.35
+G,Vecchiaia,Commercianti,1999,44.65
+G,Vecchiaia,Commercianti,2000,44.96
+G,Vecchiaia,Commercianti,2001,45.42
+G,Vecchiaia,Commercianti,2002,46.06
+G,Vecchiaia,Commercianti,2003,46.41
+G,Vecchiaia,Commercianti,2004,46.27
+G,Vecchiaia,Commercianti,2005,46.49
+G,Vecchiaia,Commercianti,2006,46.77
+G,Vecchiaia,Commercianti,2007,47.59
+G,Vecchiaia,Commercianti,2008,47.76
+G,Vecchiaia,Commercianti,2009,48.21
+G,Vecchiaia,Commercianti,2010,44.1
+G,Vecchiaia,Commercianti,2011,44.49
+G,Vecchiaia,Commercianti,2012,44.34
+G,Vecchiaia,Commercianti,2013,42.9
+G,Vecchiaia,Commercianti,2014,42.57
+G,Vecchiaia,Commercianti,2015,42.87
+G,Vecchiaia,Commercianti,2016,41.68
+G,Vecchiaia,Commercianti,2017,41.79
+G,Vecchiaia,Commercianti,2018,41.48
+G,Vecchiaia,Commercianti,2019,40.92
+G,Vecchiaia,Commercianti,2020,41.22
+G,Vecchiaia,Commercianti,2021,40.29
+G,Vecchiaia,Commercianti,2022,39.77
+G,Vecchiaia,Commercianti,2023,40.74
+G,Vecchiaia,Commercianti,2024,41.75
+G,Vecchiaia,Commercianti,2025,41.44
+H,Anticipate,Pensione di legge,1995,68.17
+H,Anticipate,Pensione di legge,1996,73.33
+H,Anticipate,Pensione di legge,1997,70.49
+H,Anticipate,Pensione di legge,1998,68.72
+H,Anticipate,Pensione di legge,1999,67.93
+H,Anticipate,Pensione di legge,2000,66.92
+H,Anticipate,Pensione di legge,2001,68.89
+H,Anticipate,Pensione di legge,2002,69.56
+H,Anticipate,Pensione di legge,2003,71.26
+H,Anticipate,Pensione di legge,2004,72.29
+H,Anticipate,Pensione di legge,2005,71.69
+H,Anticipate,Pensione di legge,2006,72.33
+H,Anticipate,Pensione di legge,2007,71.14
+H,Anticipate,Pensione di legge,2008,73.28
+H,Anticipate,Pensione di legge,2009,74.29
+H,Anticipate,Pensione di legge,2010,75.77
+H,Anticipate,Pensione di legge,2011,76.3
+H,Anticipate,Pensione di legge,2012,79.13
+H,Anticipate,Pensione di legge,2013,79.37
+H,Anticipate,Pensione di legge,2014,80.88
+H,Anticipate,Pensione di legge,2015,80.42
+H,Anticipate,Pensione di legge,2016,79.2
+H,Anticipate,Pensione di legge,2017,78.5
+H,Anticipate,Pensione di legge,2018,78.53
+H,Anticipate,Pensione di legge,2019,73.48
+H,Anticipate,Pensione di legge,2020,71.69
+H,Anticipate,Pensione di legge,2021,66.69
+H,Anticipate,Pensione di legge,2022,66.32
+H,Anticipate,Pensione di legge,2023,69.77
+H,Anticipate,Pensione di legge,2024,70.65
+H,Anticipate,Pensione di legge,2025,69.19
+H,Anticipate,Pensione pagata dai contributi,1995,35.6
+H,Anticipate,Pensione pagata dai contributi,1996,39.88
+H,Anticipate,Pensione pagata dai contributi,1997,41.01
+H,Anticipate,Pensione pagata dai contributi,1998,40.41
+H,Anticipate,Pensione pagata dai contributi,1999,42.06
+H,Anticipate,Pensione pagata dai contributi,2000,43.94
+H,Anticipate,Pensione pagata dai contributi,2001,44.79
+H,Anticipate,Pensione pagata dai contributi,2002,44.56
+H,Anticipate,Pensione pagata dai contributi,2003,46.75
+H,Anticipate,Pensione pagata dai contributi,2004,47.1
+H,Anticipate,Pensione pagata dai contributi,2005,52.01
+H,Anticipate,Pensione pagata dai contributi,2006,49.56
+H,Anticipate,Pensione pagata dai contributi,2007,51.69
+H,Anticipate,Pensione pagata dai contributi,2008,51.43
+H,Anticipate,Pensione pagata dai contributi,2009,54.34
+H,Anticipate,Pensione pagata dai contributi,2010,53.15
+H,Anticipate,Pensione pagata dai contributi,2011,53.45
+H,Anticipate,Pensione pagata dai contributi,2012,53.16
+H,Anticipate,Pensione pagata dai contributi,2013,52.34
+H,Anticipate,Pensione pagata dai contributi,2014,51.68
+H,Anticipate,Pensione pagata dai contributi,2015,53.18
+H,Anticipate,Pensione pagata dai contributi,2016,54.87
+H,Anticipate,Pensione pagata dai contributi,2017,55.5
+H,Anticipate,Pensione pagata dai contributi,2018,55.08
+H,Anticipate,Pensione pagata dai contributi,2019,55.73
+H,Anticipate,Pensione pagata dai contributi,2020,53.95
+H,Anticipate,Pensione pagata dai contributi,2021,52.45
+H,Anticipate,Pensione pagata dai contributi,2022,51.65
+H,Anticipate,Pensione pagata dai contributi,2023,52.21
+H,Anticipate,Pensione pagata dai contributi,2024,51.79
+H,Anticipate,Pensione pagata dai contributi,2025,51.54

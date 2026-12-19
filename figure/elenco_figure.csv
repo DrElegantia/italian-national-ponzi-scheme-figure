@@ -13,32 +13,34 @@ figura,didascalia,png,script
 12,Simulazione: speranza di vita e anni coperti dal montante,figure/fig_anni_coperti.png,script/fig_simulazione.py
 13,Simulazione: tasso di sostituzione,figure/fig_tasso_sost.png,script/fig_simulazione.py
 14,Tasso di sostituzione in Europa (2025),figure/fig10.png,script/fig10.py
-15,Pensioni ancora pagate nel 2026: quota non coperta dai contributi,figure/fig_cop_d.png,script/fig_copertura_v2.py
-16,"Parte delle pensioni non coperta dai contributi, per periodo",figure/fig_cop_e.png,script/fig_copertura_v2.py
-17,"Parte delle pensioni non coperta dai contributi, per gestione",figure/fig_cop_f.png,script/fig_copertura_v2.py
-18,PVR per età di pensionamento,figure/fig_pvr.png,script/fig_ridisegnate.py
-19,Reddito medio over 65 rispetto alla popolazione (2023),figure/fig12.png,script/fig12.py
-20,Reddito medio 66-75enni rispetto alla popolazione (2023),figure/fig13.png,script/fig13.py
-21,Pressione fiscale e contributiva (2025),figure/fig14.png,script/fig14.py
-22,Famiglie che arrivano a fine mese con difficoltà (2024),figure/fig15.png,script/fig15.py
-23,Evoluzione del reddito mediano netto (2003-2024),figure/fig16.png,script/fig16.py
-24,Reddito mediano degli over 65 rispetto agli under 65 in Europa,figure/fig_anziani_eu.png,script/fig_anziani_eu.py
-25,Iscritti e cancellati per trasferimento di residenza,figure/fig17.png,script/fig17.py
-26,Speranza di vita a 61 e a 67 anni (1990-2025),figure/fig_speranza_vita.png,script/fig_nuove5.py
-27,TFP a parità di potere d'acquisto (1954-2023),figure/fig18.png,script/fig18.py
-28,Distribuzione imprese per classe dimensionale (2024),figure/fig19.png,script/fig19.py
-29,Fatturato per addetto per classe dimensionale (2024),figure/fig20.png,script/fig20.py
-30,"Produttività e quota occupati (microimprese, 2024)",figure/fig21.png,script/fig21.py
-31,Dirigenti e manager per età in Europa (2025),figure/fig_manager.png,script/fig_nuove5.py
-32,Occupazione femminile per macroregione (2025),figure/fig22.png,script/fig22.py
-33a,Impatto della nascita di un figlio sulle settimane retribuite,figure/fig23a.png,script/fig23_24_split.py
-33b,Impatto della nascita di un figlio sulla retribuzione settimanale,figure/fig23b.png,script/fig23_24_split.py
-34a,Gender pay gap: retribuzione annua,figure/fig24a.png,script/fig23_24_split.py
-34b,Gender pay gap: retribuzione giornaliera,figure/fig24b.png,script/fig23_24_split.py
-35,Espatri laureati e non laureati,figure/fig_espatri.png,script/fig_ridisegnate.py
-36,Quanto guadagna di più un laureato nei paesi dove emigrano gli italiani,figure/fig_premio_laurea.png,script/fig_ridisegnate.py
-37,Spesa per la difesa in rapporto al PIL: dati NATO e conti pubblici (2014-2025),figure/fig_difesa.png,script/fig_nuove5.py
-38,"Dirigenti ex INPDAI: differenza tra pensione contributiva e pensione pagata (INPS, 2015)",figure/fig_pa_inpdai.png,script/fig_porte_aperte.py
-39,"Effetto del ricalcolo contributivo per fondo e categoria (INPS, 2015)",figure/fig_pa_fondi.png,script/fig_porte_aperte.py
-40,Come funziona il ricalcolo con soglia,figure/fig_ricalcolo_esempi.png,script/fig_ricalcolo_soglia.py
-41,Risparmio annuo a regime del ricalcolo per soglia di salvaguardia,figure/fig_ricalcolo_risparmio.png,script/fig_ricalcolo_soglia.py
+15,"Dipendenti privati, pensioni anticipate: pensione di legge e pensione pagata dai contributi",figure/fig_cop_h.png,script/fig_paper_libro.py
+16,Pensioni ancora pagate nel 2026: quota non coperta dai contributi,figure/fig_cop_d.png,script/fig_copertura_v2.py
+17,"Quota della pensione non coperta dai contributi, per gestione e anno di liquidazione",figure/fig_cop_g.png,script/fig_paper_libro.py
+18,"Parte delle pensioni non coperta dai contributi, per periodo",figure/fig_cop_e.png,script/fig_copertura_v2.py
+19,"Parte delle pensioni non coperta dai contributi, per gestione",figure/fig_cop_f.png,script/fig_copertura_v2.py
+20,PVR per età di pensionamento,figure/fig_pvr.png,script/fig_ridisegnate.py
+21,Reddito medio over 65 rispetto alla popolazione (2023),figure/fig12.png,script/fig12.py
+22,Reddito medio 66-75enni rispetto alla popolazione (2023),figure/fig13.png,script/fig13.py
+23,Pressione fiscale e contributiva (2025),figure/fig14.png,script/fig14.py
+24,Famiglie che arrivano a fine mese con difficoltà (2024),figure/fig15.png,script/fig15.py
+25,Evoluzione del reddito mediano netto (2003-2024),figure/fig16.png,script/fig16.py
+26,Reddito mediano degli over 65 rispetto agli under 65 in Europa,figure/fig_anziani_eu.png,script/fig_anziani_eu.py
+27,Iscritti e cancellati per trasferimento di residenza,figure/fig17.png,script/fig17.py
+28,Speranza di vita a 61 e a 67 anni (1990-2025),figure/fig_speranza_vita.png,script/fig_nuove5.py
+29,TFP a parità di potere d'acquisto (1954-2023),figure/fig18.png,script/fig18.py
+30,Distribuzione imprese per classe dimensionale (2024),figure/fig19.png,script/fig19.py
+31,Fatturato per addetto per classe dimensionale (2024),figure/fig20.png,script/fig20.py
+32,"Produttività e quota occupati (microimprese, 2024)",figure/fig21.png,script/fig21.py
+33,Dirigenti e manager per età in Europa (2025),figure/fig_manager.png,script/fig_nuove5.py
+34,Occupazione femminile per macroregione (2025),figure/fig22.png,script/fig22.py
+35a,Impatto della nascita di un figlio sulle settimane retribuite,figure/fig23a.png,script/fig23_24_split.py
+35b,Impatto della nascita di un figlio sulla retribuzione settimanale,figure/fig23b.png,script/fig23_24_split.py
+36a,Gender pay gap: retribuzione annua,figure/fig24a.png,script/fig23_24_split.py
+36b,Gender pay gap: retribuzione giornaliera,figure/fig24b.png,script/fig23_24_split.py
+37,Espatri laureati e non laureati,figure/fig_espatri.png,script/fig_ridisegnate.py
+38,Quanto guadagna di più un laureato nei paesi dove emigrano gli italiani,figure/fig_premio_laurea.png,script/fig_ridisegnate.py
+39,Spesa per la difesa in rapporto al PIL: dati NATO e conti pubblici (2014-2025),figure/fig_difesa.png,script/fig_nuove5.py
+40,"Dirigenti ex INPDAI: differenza tra pensione contributiva e pensione pagata (INPS, 2015)",figure/fig_pa_inpdai.png,script/fig_porte_aperte.py
+41,"Effetto del ricalcolo contributivo per fondo e categoria (INPS, 2015)",figure/fig_pa_fondi.png,script/fig_porte_aperte.py
+42,Come funziona il ricalcolo con soglia,figure/fig_ricalcolo_esempi.png,script/fig_ricalcolo_soglia.py
+43,Risparmio annuo a regime del ricalcolo per soglia di salvaguardia,figure/fig_ricalcolo_risparmio.png,script/fig_ricalcolo_soglia.py
