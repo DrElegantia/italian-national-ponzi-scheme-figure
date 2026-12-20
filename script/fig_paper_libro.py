@@ -1,4 +1,5 @@
-"""Figure 2 e 3 del paper sulla copertura contributiva nello stile del libro (grigi, verticali).
+"""Figure 2 e 3 del paper sulla copertura contributiva nello stile del libro (grigi, verticali), con il rendimento
+dell'1,5% dopo l'uscita dei coefficienti di legge (il paper usa il caso base a rendimento zero).
 fig_cop_g: quota della pensione non coperta per anno di liquidazione, anticipate e vecchiaia.
 fig_cop_h: dipendenti privati, pensioni anticipate: tasso di sostituzione di legge e coperto dai contributi.
 Dati: con la variabile d'ambiente MODELLO_COPERTURA (cartella del repository del modello sulla copertura
@@ -12,6 +13,8 @@ MOD = os.environ.get("MODELLO_COPERTURA")
 if MOD:
     sys.path.insert(0, MOD); os.chdir(MOD)
     import simulazione_coorti as S, simulazione_autonomi as SA, simulazione_fondi as SF, robustezza_fondi as RF
+    import variante_rendimento_pensione as V
+    R15 = 0.015   # rendimento dell'1,5% dei coefficienti di legge, come il testo del libro (variante_rendimento_pensione.q_var)
 
 def serie(righe, campo="q"):
     acc = defaultdict(lambda: [0.0, 0.0])
@@ -20,9 +23,16 @@ def serie(righe, campo="q"):
     return {k: v[0] / v[1] for k, v in sorted(acc.items())}
 
 if MOD:
-    fondi = SF.simula()
-    fpld = RF.senza_fondi(S.simula(), RF.quota_fondi_per_decorrenza(fondi))
-    aut = SA.simula()
+    def v15(righe, sx):
+        out_ = []
+        for r in righe:
+            q = V.q_var(r["q"], r["decorrenza"], r["eta"], sx(r), R15)
+            out_.append(dict(r, q=q, ts_coperto=r.get("ts_legge", 0) * (1 - q)))
+        return out_
+    fondi0 = SF.simula()
+    fpld = v15(RF.senza_fondi(S.simula(), RF.quota_fondi_per_decorrenza(fondi0)), lambda r: r["sesso"])
+    fondi = v15(fondi0, lambda r: "FONDO:" + r["fondo"])
+    aut = v15(SA.simula(), lambda r: "AUT")
     ant = [r for r in fpld if r["canale"] == "Anticipate"]
     def dati_g(canale):
         d = {"Dipendenti privati": serie([r for r in fpld if r["canale"] == canale]),
@@ -54,12 +64,13 @@ for ax, canale, tit in zip(axs, ("Anticipate", "Vecchiaia"), ("Pensioni anticipa
         ax.plot(xs, [s[x] * 100 for x in xs], ls=ls, color=c, lw=1.4, marker=m, ms=2.8, markevery=5, label=nome)
         for x in xs: out.append(["G", canale, nome, x, round(s[x] * 100, 2)])
     ax.set_title(tit, fontsize=8, loc="left", fontweight="bold")
-    ax.set_ylim(0, 100); ax.set_ylabel("Quota non coperta (%)")
+    ax.set_ylim(-20, 100); ax.set_ylabel("Quota non coperta (%)")
+    ax.axhline(0, color="#333333", lw=0.6)
     ax.set_xticks([1995, 2005, 2015, 2025])
 axs[1].set_xlabel("Anno di liquidazione")
-axs[0].legend(loc="lower left", frameon=False, fontsize=6.5, ncol=2, columnspacing=0.8, handlelength=2.2, borderaxespad=0.2)
+axs[0].legend(loc="upper right", frameon=False, fontsize=6.5, ncol=2, columnspacing=0.8, handlelength=2.2, borderaxespad=0.2)
 fig.subplots_adjust(top=0.86, bottom=0.17, hspace=0.25, left=0.17, right=0.97)
-salva(fig, "fig_cop_g", FONTE, "Rendimento del montante dell'1,5% oltre l'inflazione; media pesata\nper la spesa 2026. Dipendenti privati: fondi speciali esclusi.")
+salva(fig, "fig_cop_g", FONTE, "Rendimento del montante dell'1,5% oltre l'inflazione; media pesata\nper la spesa 2026. Dipendenti privati: fondi speciali esclusi. Sotto zero:\ni contributi superano la pensione.")
 
 # H: tasso di sostituzione di legge e coperto, dipendenti privati, anticipate
 H = dati_h()

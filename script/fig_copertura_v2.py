@@ -10,7 +10,7 @@ out = []
 
 # d
 per = ["1981-1994", "1995-2001", "2002-2011", "2012-2018", "2019-2025"]
-ges = [("Dipendenti\nprivati", [39.5, 21.8, 12.9, 12.7, 4.6]), ("Dipendenti\npubblici", [50.9, 26.1, 18.7, 22.2, 17.4]),
+ges = [("Dipendenti\nprivati", [39.5, 21.8, 12.9, 12.7, 4.6]), ("Dipendenti\npubblici", [50.9, 26.1, 18.8, 22.2, 17.4]),
        ("Artigiani", [81.6, 74.6, 62.1, 49.3, 28.5]), ("Commercianti", [77.4, 33.9, 35.4, 32.1, 31.0])]
 fig, ax = nuova_figura("Pensioni ancora pagate nel 2026:\nquota non coperta dai contributi,\nper periodo di liquidazione")
 w = 0.16; col = [GRIGI[0], GRIGI[5], GRIGI[1], GRIGI[2], GRIGI[3]]
@@ -51,13 +51,16 @@ fig, ax = nuova_figura("Parte delle pensioni non coperta\ndai contributi, per ge
 g = lambda c: [float(r[c + " euro 2025"]) for r in R]
 cinque = ["Dipendenti privati (FPLD e fondi speciali)", "Dipendenti pubblici", "Artigiani", "Commercianti", "Coltivatori diretti"]
 altre = [float(r["totale euro 2025"]) - sum(float(r[c + " euro 2025"]) for c in cinque) for r in R]
-priv = [a + b for a, b in zip(g("Dipendenti privati (FPLD e fondi speciali)"), g("Altre gestioni INPS"))]  # gruppo dei dipendenti privati
+# Gestione separata e Fondo clero (dentro «Altre gestioni INPS») vanno con le casse; ex IPOST, ex ENPALS e minatori con i dipendenti privati
+DET = list(csv.DictReader(open(os.path.join(os.path.dirname(__file__), "..", "dati", "scoperto_annuo_dettaglio_crescita_effettiva.csv"))))
+gc = {a: sum(float(x["scoperto_mld_euro_2025"]) for x in DET if int(x["anno"]) == a and x["gestione"] in ("Gestione separata", "Fondo clero")) for a in anni}
+priv = [a + b - gc[y] for a, b, y in zip(g("Dipendenti privati (FPLD e fondi speciali)"), g("Altre gestioni INPS"), anni)]  # gruppo dei dipendenti privati
 altre = [float(r["totale euro 2025"]) - p_ - sum(float(r[c + " euro 2025"]) for c in cinque[1:]) for r, p_ in zip(R, priv)]
 barre(ax, [(("Dipendenti privati", priv), GRIGI[0]),
            (("Dipendenti pubblici", g("Dipendenti pubblici")), GRIGI[5]),
            (("Artigiani", g("Artigiani")), GRIGI[1]), (("Commercianti", g("Commercianti")), GRIGI[2]),
-           (("Coltivatori diretti", g("Coltivatori diretti")), GRIGI[3]), (("Casse dei professionisti e Fondo clero", altre), GRIGI[4])])
-salva(fig, "fig_cop_f", FONTE, "Dipendenti privati: FPLD, fondi speciali e altre gestioni INPS. Rendimento del montante pari alla crescita reale del PIL; pensioni liquidate dal 1981.")
+           (("Coltivatori diretti", g("Coltivatori diretti")), GRIGI[3]), (("Gestione separata, Fondo clero e casse", altre), GRIGI[4])])
+salva(fig, "fig_cop_f", FONTE, "Dipendenti privati: FPLD, fondi speciali, ex IPOST, ex ENPALS e minatori. Rendimento del montante pari alla crescita reale del PIL; pensioni liquidate dal 1981.")
 
 with open(os.path.join(os.path.dirname(__file__), "..", "dati", "fig_copertura_v2.csv"), "w", newline="") as fh:
     w_ = csv.writer(fh); w_.writerow(["figura", "serie", "x", "valore"]); w_.writerows(out)
