@@ -11,7 +11,8 @@ from stile import nuova_figura, salva, GRIGI, it
 DATI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dati", "fig_paper_libro.csv")
 MOD = os.environ.get("MODELLO_COPERTURA")
 if MOD:
-    sys.path.insert(0, MOD); os.chdir(MOD)
+    # codice in codice/ nel repository del modello, nella radice nella cartella di lavoro
+    sys.path.insert(0, os.path.join(MOD, "codice") if os.path.isdir(os.path.join(MOD, "codice")) else MOD); os.chdir(MOD)
     import simulazione_coorti as S, simulazione_autonomi as SA, simulazione_fondi as SF, robustezza_fondi as RF
     import variante_rendimento_pensione as V
     R15 = 0.015   # rendimento dell'1,5% dei coefficienti di legge, come il testo del libro (variante_rendimento_pensione.q_var)
