@@ -42,10 +42,10 @@ salva(fig, "fig_ricalcolo_esempi", fonte="esempi costruiti per illustrare la reg
 # --- Figura 2: risparmio per soglia e gestione ------------------------------
 soglie = ["1.530\n(mediana)", "2.500", "3.000", "4.000", "5.000"]
 fpld = [10.7, 4.5, 2.5, 0.8, 0.4]
-pubb = [13.1, 6.3, 3.4, 1.7, 1.2]
+pubb = [12.1, 5.9, 3.1, 1.5, 1.1]
 art = [3.1, 0.6, 0.3, 0.0, 0.0]
 com = [2.1, 0.7, 0.4, 0.1, 0.0]
-tot = [28.9, 12.2, 6.6, 2.7, 1.6]
+tot = [27.9, 11.7, 6.3, 2.5, 1.5]
 fig, ax = nuova_figura("Risparmio annuo a regime del ricalcolo\nper soglia di salvaguardia (miliardi di euro)")
 x = np.arange(len(soglie)); base = np.zeros(len(soglie))
 for serie, nome, col in [(fpld, "Dipendenti privati", GRIGI[0]), (pubb, "Dipendenti pubblici", GRIGI[2]),
