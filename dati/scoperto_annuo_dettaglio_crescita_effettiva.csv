@@ -161,7 +161,7 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 1999,Altre gestioni INPS,Minatori,1981-1994,0.0105,0.0,0.0177
 2000,Altre gestioni INPS,Minatori,1981-1994,0.0104,0.0,0.0171
 2001,Altre gestioni INPS,Minatori,1981-1994,0.0105,0.0,0.0166
-2002,Altre gestioni INPS,Minatori,1981-1994,0.0105,0.0,0.0162
+2002,Altre gestioni INPS,Minatori,1981-1994,0.0104,0.0,0.0162
 2003,Altre gestioni INPS,Minatori,1981-1994,0.0103,0.0,0.0155
 2004,Altre gestioni INPS,Minatori,1981-1994,0.0101,0.0,0.0149
 2005,Altre gestioni INPS,Minatori,1981-1994,0.0098,0.0,0.0142
@@ -217,28 +217,28 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 2024,Altre gestioni INPS,Minatori,dal 1995,0.0061,0.0,0.0062
 2025,Altre gestioni INPS,Minatori,dal 1995,0.006,0.0,0.006
 1995,Artigiani,Artigiani,1981-1994,1.9459,2.3838,3.5863
-1996,Artigiani,Artigiani,1981-1994,2.0204,2.4747,3.58
+1996,Artigiani,Artigiani,1981-1994,2.0203,2.4747,3.58
 1997,Artigiani,Artigiani,1981-1994,2.0659,2.5301,3.5874
-1998,Artigiani,Artigiani,1981-1994,2.0652,2.5291,3.5175
+1998,Artigiani,Artigiani,1981-1994,2.0652,2.5291,3.5174
 1999,Artigiani,Artigiani,1981-1994,2.0638,2.5271,3.4576
-2000,Artigiani,Artigiani,1981-1994,2.0573,2.5188,3.3613
-2001,Artigiani,Artigiani,1981-1994,2.0694,2.5334,3.2895
-2002,Artigiani,Artigiani,1981-1994,2.0817,2.5482,3.2295
+2000,Artigiani,Artigiani,1981-1994,2.0572,2.5188,3.3612
+2001,Artigiani,Artigiani,1981-1994,2.0694,2.5334,3.2894
+2002,Artigiani,Artigiani,1981-1994,2.0817,2.5482,3.2294
 2003,Artigiani,Artigiani,1981-1994,2.0867,2.554,3.153
 2004,Artigiani,Artigiani,1981-1994,2.0944,2.5628,3.0963
 2005,Artigiani,Artigiani,1981-1994,2.0928,2.5603,3.0336
 2006,Artigiani,Artigiani,1981-1994,2.0646,2.5256,2.9315
-2007,Artigiani,Artigiani,1981-1994,2.0389,2.4936,2.843
+2007,Artigiani,Artigiani,1981-1994,2.0389,2.4936,2.8429
 2008,Artigiani,Artigiani,1981-1994,2.0419,2.4966,2.7549
 2009,Artigiani,Artigiani,1981-1994,1.9903,2.4324,2.6646
 2010,Artigiani,Artigiani,1981-1994,1.9494,2.3815,2.5707
 2011,Artigiani,Artigiani,1981-1994,1.9281,2.3546,2.4738
 2012,Artigiani,Artigiani,1981-1994,1.8897,2.3066,2.353
 2013,Artigiani,Artigiani,1981-1994,1.8675,2.2785,2.2973
-2014,Artigiani,Artigiani,1981-1994,1.8185,2.218,2.2316
+2014,Artigiani,Artigiani,1981-1994,1.8184,2.218,2.2316
 2015,Artigiani,Artigiani,1981-1994,1.7287,2.1073,2.1207
 2016,Artigiani,Artigiani,1981-1994,1.6277,1.9828,1.9986
-2017,Artigiani,Artigiani,1981-1994,1.5245,1.8558,1.8493
+2017,Artigiani,Artigiani,1981-1994,1.5245,1.8558,1.8492
 2018,Artigiani,Artigiani,1981-1994,1.4327,1.7426,1.7183
 2019,Artigiani,Artigiani,1981-1994,1.342,1.6309,1.5997
 2020,Artigiani,Artigiani,1981-1994,1.234,1.4984,1.4731
@@ -1116,24 +1116,24 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 2024,Coltivatori diretti,"Coltivatori diretti, integrazione al minimo",dal 1995,0.1059,0.0,0.1075
 2025,Coltivatori diretti,"Coltivatori diretti, integrazione al minimo",dal 1995,0.1058,0.0,0.1058
 1995,Commercianti,Commercianti,1981-1994,1.4795,1.903,2.7266
-1996,Commercianti,Commercianti,1981-1994,1.5302,1.9681,2.7115
+1996,Commercianti,Commercianti,1981-1994,1.5302,1.9681,2.7114
 1997,Commercianti,Commercianti,1981-1994,1.5583,2.0041,2.7059
-1998,Commercianti,Commercianti,1981-1994,1.5482,1.9911,2.6369
+1998,Commercianti,Commercianti,1981-1994,1.5482,1.9911,2.6368
 1999,Commercianti,Commercianti,1981-1994,1.537,1.9766,2.5749
 2000,Commercianti,Commercianti,1981-1994,1.5217,1.9568,2.4862
 2001,Commercianti,Commercianti,1981-1994,1.5198,1.9543,2.4158
-2002,Commercianti,Commercianti,1981-1994,1.5176,1.9513,2.3542
+2002,Commercianti,Commercianti,1981-1994,1.5175,1.9513,2.3542
 2003,Commercianti,Commercianti,1981-1994,1.4996,1.9281,2.2658
-2004,Commercianti,Commercianti,1981-1994,1.4987,1.9267,2.2155
-2005,Commercianti,Commercianti,1981-1994,1.4924,1.9183,2.1633
+2004,Commercianti,Commercianti,1981-1994,1.4986,1.9267,2.2155
+2005,Commercianti,Commercianti,1981-1994,1.4923,1.9183,2.1632
 2006,Commercianti,Commercianti,1981-1994,1.4564,1.8721,2.0679
 2007,Commercianti,Commercianti,1981-1994,1.4211,1.8265,1.9815
 2008,Commercianti,Commercianti,1981-1994,1.3975,1.7959,1.8855
 2009,Commercianti,Commercianti,1981-1994,1.3506,1.7351,1.8082
-2010,Commercianti,Commercianti,1981-1994,1.3173,1.6917,1.7371
-2011,Commercianti,Commercianti,1981-1994,1.3017,1.6712,1.6701
+2010,Commercianti,Commercianti,1981-1994,1.3172,1.6917,1.737
+2011,Commercianti,Commercianti,1981-1994,1.3016,1.6712,1.67
 2012,Commercianti,Commercianti,1981-1994,1.2737,1.6348,1.5859
-2013,Commercianti,Commercianti,1981-1994,1.2528,1.6075,1.5411
+2013,Commercianti,Commercianti,1981-1994,1.2527,1.6075,1.5411
 2014,Commercianti,Commercianti,1981-1994,1.218,1.5626,1.4947
 2015,Commercianti,Commercianti,1981-1994,1.1342,1.4546,1.3914
 2016,Commercianti,Commercianti,1981-1994,1.0524,1.3489,1.2922
@@ -1239,64 +1239,64 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 2023,Commercianti,"Commercianti, integrazione al minimo",dal 1995,0.2809,0.0,0.288
 2024,Commercianti,"Commercianti, integrazione al minimo",dal 1995,0.2901,0.0,0.2945
 2025,Commercianti,"Commercianti, integrazione al minimo",dal 1995,0.3003,0.0,0.3003
-1995,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.2054,36.5878,29.866
-1996,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.8125,37.9713,29.7912
-1997,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1867,38.8303,29.8446
-1998,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1566,38.7771,29.2209
-1999,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1182,38.7071,28.6786
-2000,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.0347,38.5356,27.8323
-2001,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1071,38.7182,27.1932
-2002,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1781,38.8989,26.6491
-2003,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.0358,38.698,25.7405
-2004,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.8709,38.4565,24.9409
-2005,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.5775,37.913,24.03
-2006,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.209,37.1981,23.0147
-2007,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,15.8578,36.5099,22.1115
-2008,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,15.4457,35.6721,20.8392
-2009,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,15.2254,35.2671,20.384
-2010,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,14.6254,33.9674,19.2866
-2011,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,14.1649,32.9672,18.1739
-2012,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,13.7315,31.9893,17.0978
-2013,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,13.3639,31.1524,16.4396
-2014,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,12.8051,29.862,15.7143
-2015,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,11.999,28.0537,14.7194
-2016,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,11.1641,26.1801,13.708
-2017,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,10.3782,24.3955,12.5887
-2018,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,9.6344,22.7111,11.555
-2019,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,8.9116,21.06,10.6232
-2020,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,8.1322,19.2492,9.7074
-2021,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,7.276,17.2615,8.5257
-2022,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,6.8276,16.2272,7.3938
-2023,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,6.4703,15.4093,6.634
-2024,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,5.8042,13.8475,5.8931
-2025,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,5.1584,12.3253,5.1584
-1995,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9141,0.0,1.6847
-1996,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9487,0.0,1.6811
-1997,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9702,0.0,1.6848
-1998,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.969,0.0,1.6503
-1999,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9673,0.0,1.6205
-2000,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.963,0.0,1.5735
-2001,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9677,0.0,1.5382
-2002,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9723,0.0,1.5083
-2003,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9674,0.0,1.4617
-2004,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9615,0.0,1.4214
-2005,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.948,0.0,1.3742
-2006,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9303,0.0,1.3209
-2007,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9133,0.0,1.2734
-2008,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8925,0.0,1.2041
-2009,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8825,0.0,1.1815
-2010,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8502,0.0,1.1211
-2011,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8253,0.0,1.0589
-2012,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.801,0.0,0.9973
-2013,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.7801,0.0,0.9596
-2014,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.7479,0.0,0.9178
-2015,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.7028,0.0,0.8622
-2016,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.6561,0.0,0.8057
-2017,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.6116,0.0,0.7419
-2018,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.5696,0.0,0.6832
-2019,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.5284,0.0,0.6299
-2020,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.4832,0.0,0.5768
-2021,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.4336,0.0,0.508
+1995,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.2018,36.5878,29.8594
+1996,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.8088,37.9713,29.7847
+1997,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.183,38.8303,29.838
+1998,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1528,38.7771,29.2145
+1999,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1145,38.7071,28.6724
+2000,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.031,38.5356,27.8263
+2001,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1034,38.7182,27.1874
+2002,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.1744,38.8989,26.6434
+2003,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,17.0323,38.698,25.7352
+2004,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.8675,38.4565,24.9359
+2005,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.5743,37.913,24.0254
+2006,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,16.206,37.1981,23.0105
+2007,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,15.855,36.5099,22.1075
+2008,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,15.443,35.6721,20.8356
+2009,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,15.2228,35.2671,20.3806
+2010,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,14.6231,33.9674,19.2835
+2011,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,14.1627,32.9672,18.171
+2012,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,13.7294,31.9893,17.0952
+2013,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,13.3619,31.1524,16.4372
+2014,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,12.8032,29.862,15.712
+2015,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,11.9973,28.0537,14.7173
+2016,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,11.1626,26.1801,13.7062
+2017,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,10.3769,24.3955,12.5871
+2018,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,9.6333,22.7111,11.5537
+2019,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,8.9107,21.06,10.6221
+2020,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,8.1313,19.2492,9.7064
+2021,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,7.2754,17.2615,8.5249
+2022,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,6.827,16.2272,7.3932
+2023,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,6.4699,15.4093,6.6335
+2024,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,5.8038,13.8475,5.8927
+2025,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD)",1981-1994,5.1581,12.3253,5.1581
+1995,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9142,0.0,1.6849
+1996,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9488,0.0,1.6812
+1997,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9703,0.0,1.6849
+1998,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.969,0.0,1.6504
+1999,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9673,0.0,1.6206
+2000,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9631,0.0,1.5736
+2001,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9678,0.0,1.5383
+2002,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9723,0.0,1.5084
+2003,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9675,0.0,1.4618
+2004,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9615,0.0,1.4215
+2005,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9481,0.0,1.3743
+2006,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9304,0.0,1.321
+2007,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.9133,0.0,1.2735
+2008,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8925,0.0,1.2042
+2009,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8826,0.0,1.1816
+2010,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8502,0.0,1.1212
+2011,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.8254,0.0,1.059
+2012,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.801,0.0,0.9974
+2013,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.7802,0.0,0.9597
+2014,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.748,0.0,0.9179
+2015,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.7029,0.0,0.8622
+2016,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.6562,0.0,0.8057
+2017,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.6117,0.0,0.742
+2018,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.5697,0.0,0.6832
+2019,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.5285,0.0,0.63
+2020,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.4833,0.0,0.5769
+2021,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.4336,0.0,0.5081
 2022,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.4078,0.0,0.4416
 2023,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.3875,0.0,0.3973
 2024,Dipendenti privati (FPLD e fondi speciali),"Dipendenti privati (FPLD e fondi, regole FPLD), integrazione al minimo",1981-1994,0.3484,0.0,0.3537
@@ -1394,65 +1394,65 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 2023,Dipendenti privati (FPLD e fondi speciali),Sei fondi speciali,dal 1995,2.6962,14.2002,2.7644
 2024,Dipendenti privati (FPLD e fondi speciali),Sei fondi speciali,dal 1995,2.7145,14.3362,2.7561
 2025,Dipendenti privati (FPLD e fondi speciali),Sei fondi speciali,dal 1995,2.7286,14.4594,2.7286
-1995,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.5872,10.0108,10.297
-1996,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.8327,10.4487,10.3354
-1997,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.0054,10.7561,10.4283
-1998,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.0411,10.8171,10.2891
-1999,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.0936,10.9097,10.2087
-2000,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.133,10.9789,10.0205
-2001,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.2345,11.1595,9.9102
-2002,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.3403,11.3476,9.8359
-2003,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.425,11.498,9.7079
-2004,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.5106,11.6499,9.6249
-2005,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.5636,11.7433,9.5144
-2006,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.5918,11.7924,9.3596
-2007,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.635,11.8681,9.2515
-2008,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.654,11.9008,8.9775
-2009,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.7623,12.093,9.0535
-2010,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6986,11.9775,8.8334
-2011,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6863,11.9538,8.5787
-2012,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6692,11.9133,8.3042
-2013,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.4658,11.5603,7.9539
-2014,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.1663,11.0369,7.5672
-2015,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.8621,10.5078,7.1911
-2016,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.5572,9.9767,6.8235
-2017,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.251,9.4405,6.3694
-2018,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.0128,9.0255,6.0121
-2019,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,4.779,8.6172,5.6968
-2020,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,4.4713,8.0754,5.3374
-2021,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,4.1609,7.5238,4.8755
-2022,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.9121,7.0828,4.2366
-2023,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.9491,7.1553,4.049
-2024,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.9301,7.1205,3.9903
-2025,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.7375,6.7729,3.7375
-1995,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,0.0546,0.2458,0.1006
-1996,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,0.8093,2.2521,1.434
-1997,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,1.7014,4.3948,2.9544
-1998,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,2.1063,5.6592,3.5875
-1999,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,2.5923,7.0893,4.343
-2000,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,3.019,8.474,4.9326
-2001,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,3.4147,9.8019,5.4279
-2002,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,3.8475,11.1537,5.9688
-2003,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,4.3694,12.7509,6.6019
-2004,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,4.8896,14.3451,7.2285
-2005,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,5.4046,15.9572,7.8343
-2006,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,6.2518,18.441,8.8767
-2007,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,7.4063,21.6954,10.3271
-2008,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,8.2176,24.0592,11.0871
-2009,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,9.2863,27.2933,12.4326
-2010,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,10.1095,30.3338,13.3314
-2011,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,11.0202,33.3846,14.1391
-2012,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,11.7189,35.7578,14.5919
-2013,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,12.062,36.9281,14.838
-2014,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,12.3871,38.1903,15.2013
-2015,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,13.0172,40.3652,15.9684
-2016,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,13.4987,42.0993,16.5746
-2017,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,13.9394,43.861,16.9083
-2018,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,14.6371,47.2,17.555
-2019,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,15.3566,50.6591,18.306
-2020,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,15.9309,53.4902,19.0168
-2021,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,16.2047,56.2283,18.9879
-2022,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,16.7982,59.2545,18.1913
-2023,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,18.2886,64.7538,18.7511
-2024,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,19.4679,68.8975,19.7661
-2025,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,19.9467,70.6847,19.9467
+1995,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.5818,10.0108,10.287
+1996,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.8271,10.4487,10.3254
+1997,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.9996,10.7561,10.4182
+1998,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.0352,10.8171,10.2791
+1999,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.0877,10.9097,10.1988
+2000,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.127,10.9789,10.0107
+2001,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.2284,11.1595,9.9006
+2002,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.3341,11.3476,9.8264
+2003,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.4187,11.498,9.6985
+2004,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.5043,11.6499,9.6156
+2005,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.5572,11.7433,9.5051
+2006,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.5854,11.7924,9.3505
+2007,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6285,11.8681,9.2425
+2008,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6475,11.9008,8.9687
+2009,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.7557,12.093,9.0447
+2010,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.692,11.9775,8.8248
+2011,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6798,11.9538,8.5704
+2012,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.6627,11.9133,8.2961
+2013,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.4595,11.5603,7.9461
+2014,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,6.1602,11.0369,7.5597
+2015,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.8563,10.5078,7.184
+2016,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.5516,9.9767,6.8167
+2017,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.2457,9.4405,6.363
+2018,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,5.0078,9.0255,6.0061
+2019,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,4.7742,8.6172,5.6911
+2020,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,4.4667,8.0754,5.332
+2021,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,4.1567,7.5238,4.8706
+2022,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.9081,7.0828,4.2322
+2023,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.9451,7.1553,4.0448
+2024,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.926,7.1205,3.9862
+2025,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",1981-1994,3.7337,6.7729,3.7337
+1995,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,0.0537,0.2458,0.0989
+1996,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,0.8066,2.2521,1.4292
+1997,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,1.6966,4.3948,2.9462
+1998,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,2.1001,5.6592,3.5768
+1999,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,2.5839,7.0893,4.3289
+2000,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,3.0083,8.474,4.9152
+2001,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,3.4012,9.8019,5.4065
+2002,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,3.8313,11.1537,5.9437
+2003,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,4.3364,12.7509,6.5521
+2004,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,4.8304,14.3451,7.1409
+2005,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,5.3202,15.9572,7.712
+2006,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,6.1153,18.441,8.683
+2007,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,7.2147,21.6954,10.0599
+2008,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,7.9786,24.0592,10.7647
+2009,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,9.0001,27.2933,12.0495
+2010,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,9.7618,30.3338,12.8729
+2011,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,10.6079,33.3846,13.6102
+2012,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,11.2581,35.7578,14.0181
+2013,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,11.5768,36.9281,14.2411
+2014,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,11.8703,38.1903,14.567
+2015,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,12.4426,40.3652,15.2636
+2016,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,12.8838,42.0993,15.8196
+2017,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,13.288,43.861,16.1182
+2018,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,13.9367,47.2,16.7149
+2019,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,14.6153,50.6591,17.4223
+2020,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,15.1531,53.4902,18.0884
+2021,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,15.3815,56.2283,18.0232
+2022,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,15.9356,59.2545,17.2572
+2023,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,17.3643,64.7538,17.8035
+2024,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,18.5068,68.8975,18.7902
+2025,Dipendenti pubblici,"CTPS, CPDEL, CPS, CPI, CPUG",dal 1995,18.9796,70.6847,18.9796
