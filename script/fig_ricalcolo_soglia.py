@@ -48,7 +48,7 @@ com = [2.1, 0.7, 0.4, 0.1, 0.0]
 tot = [26.7, 11.1, 5.9, 2.3, 1.4]
 fig, ax = nuova_figura("Risparmio annuo a regime del ricalcolo\nper soglia di salvaguardia (miliardi di euro)")
 x = np.arange(len(soglie)); base = np.zeros(len(soglie))
-for serie, nome, col in [(fpld, "Dipendenti privati", GRIGI[0]), (pubb, "Dipendenti pubblici", GRIGI[2]),
+for serie, nome, col in [(fpld, "Dipendenti privati (FPLD)", GRIGI[0]), (pubb, "Dipendenti pubblici", GRIGI[2]),
                          (art, "Artigiani", GRIGI[3]), (com, "Commercianti", GRIGI[4])]:
     ax.bar(x, serie, 0.6, bottom=base, color=col, edgecolor="#333333", linewidth=0.4, label=nome)
     base += np.array(serie)
@@ -61,5 +61,5 @@ ax.grid(axis="x", visible=False)
 ax.legend(loc="upper right", frameon=False)
 salva(fig, "fig_ricalcolo_risparmio",
       fonte="elaborazione su dati INPS (osservatori statistici).",
-      nota="Pensioni liquidate dal 1995 (spesa 223 miliardi);\nsoglia applicata alla singola pensione.")
+      nota="Pensioni liquidate dal 1995 (spesa 223 miliardi), esclusi i fondi\nspeciali; soglia applicata alla singola pensione.")
 print("ok")
