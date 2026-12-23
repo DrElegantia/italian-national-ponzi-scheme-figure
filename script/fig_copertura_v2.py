@@ -10,8 +10,8 @@ out = []
 
 # d
 per = ["1981-1994", "1995-2001", "2002-2011", "2012-2018", "2019-2025"]
-ges = [("Dipendenti\nprivati", [34.1, 17.8, 9.0, 8.0, 2.3]), ("Dipendenti\npubblici", [47.6, 22.4, 15.3, 15.9, 15.6]),
-       ("Artigiani", [81.2, 60.1, 45.6, 33.5, 19.6]), ("Commercianti", [76.8, 33.3, 34.5, 31.0, 30.2])]
+ges = [("Dipendenti\nprivati", [34.1, 17.8, 9.0, 8.6, 2.7]), ("Dipendenti\npubblici", [47.8, 22.6, 15.2, 16.0, 16.1]),
+       ("Artigiani", [81.2, 60.1, 45.6, 33.8, 19.8]), ("Commercianti", [76.8, 33.3, 34.5, 31.0, 30.2])]
 fig, ax = nuova_figura("Pensioni ancora pagate nel 2026:\nquota non coperta dai contributi,\nper periodo di liquidazione")
 w = 0.16; col = [GRIGI[0], GRIGI[5], GRIGI[1], GRIGI[2], GRIGI[3]]
 for j, p in enumerate(per):

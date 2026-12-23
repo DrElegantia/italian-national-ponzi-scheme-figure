@@ -1,86 +1,86 @@
 figura,serie,x,valore
 d,Dipendenti privati,1981-1994,34.1
-d,Dipendenti pubblici,1981-1994,47.6
+d,Dipendenti pubblici,1981-1994,47.8
 d,Artigiani,1981-1994,81.2
 d,Commercianti,1981-1994,76.8
 d,Dipendenti privati,1995-2001,17.8
-d,Dipendenti pubblici,1995-2001,22.4
+d,Dipendenti pubblici,1995-2001,22.6
 d,Artigiani,1995-2001,60.1
 d,Commercianti,1995-2001,33.3
 d,Dipendenti privati,2002-2011,9.0
-d,Dipendenti pubblici,2002-2011,15.3
+d,Dipendenti pubblici,2002-2011,15.2
 d,Artigiani,2002-2011,45.6
 d,Commercianti,2002-2011,34.5
-d,Dipendenti privati,2012-2018,8.0
-d,Dipendenti pubblici,2012-2018,15.9
-d,Artigiani,2012-2018,33.5
+d,Dipendenti privati,2012-2018,8.6
+d,Dipendenti pubblici,2012-2018,16.0
+d,Artigiani,2012-2018,33.8
 d,Commercianti,2012-2018,31.0
-d,Dipendenti privati,2019-2025,2.3
-d,Dipendenti pubblici,2019-2025,15.6
-d,Artigiani,2019-2025,19.6
+d,Dipendenti privati,2019-2025,2.7
+d,Dipendenti pubblici,2019-2025,16.1
+d,Artigiani,2019-2025,19.8
 d,Commercianti,2019-2025,30.2
-e,Liquidate tra il 1981 e il 1994,1995,47.92
-e,Liquidate tra il 1981 e il 1994,1996,47.88
-e,Liquidate tra il 1981 e il 1994,1997,48.06
-e,Liquidate tra il 1981 e il 1994,1998,47.17
-e,Liquidate tra il 1981 e il 1994,1999,46.44
-e,Liquidate tra il 1981 e il 1994,2000,45.21
-e,Liquidate tra il 1981 e il 1994,2001,44.32
-e,Liquidate tra il 1981 e il 1994,2002,43.59
-e,Liquidate tra il 1981 e il 1994,2003,42.41
-e,Liquidate tra il 1981 e il 1994,2004,41.43
-e,Liquidate tra il 1981 e il 1994,2005,40.31
-e,Liquidate tra il 1981 e il 1994,2006,38.96
-e,Liquidate tra il 1981 e il 1994,2007,37.78
-e,Liquidate tra il 1981 e il 1994,2008,36.07
-e,Liquidate tra il 1981 e il 1994,2009,35.49
-e,Liquidate tra il 1981 e il 1994,2010,34.0
-e,Liquidate tra il 1981 e il 1994,2011,32.46
-e,Liquidate tra il 1981 e il 1994,2012,30.81
-e,Liquidate tra il 1981 e il 1994,2013,29.71
-e,Liquidate tra il 1981 e il 1994,2014,28.49
-e,Liquidate tra il 1981 e il 1994,2015,26.9
-e,Liquidate tra il 1981 e il 1994,2016,25.27
-e,Liquidate tra il 1981 e il 1994,2017,23.36
-e,Liquidate tra il 1981 e il 1994,2018,21.68
-e,Liquidate tra il 1981 e il 1994,2019,20.17
-e,Liquidate tra il 1981 e il 1994,2020,18.6
-e,Liquidate tra il 1981 e il 1994,2021,16.56
-e,Liquidate tra il 1981 e il 1994,2022,14.46
-e,Liquidate tra il 1981 e il 1994,2023,13.22
-e,Liquidate tra il 1981 e il 1994,2024,12.13
-e,Liquidate tra il 1981 e il 1994,2025,10.86
-e,Liquidate dal 1995,1995,2.62
-e,Liquidate dal 1995,1996,7.76
-e,Liquidate dal 1995,1997,12.22
-e,Liquidate dal 1995,1998,14.57
-e,Liquidate dal 1995,1999,17.46
-e,Liquidate dal 1995,2000,19.53
-e,Liquidate dal 1995,2001,22.29
-e,Liquidate dal 1995,2002,24.87
-e,Liquidate dal 1995,2003,28.25
-e,Liquidate dal 1995,2004,31.57
-e,Liquidate dal 1995,2005,34.38
-e,Liquidate dal 1995,2006,37.9
-e,Liquidate dal 1995,2007,41.47
-e,Liquidate dal 1995,2008,44.38
-e,Liquidate dal 1995,2009,47.51
-e,Liquidate dal 1995,2010,49.73
-e,Liquidate dal 1995,2011,50.97
-e,Liquidate dal 1995,2012,51.84
-e,Liquidate dal 1995,2013,52.97
-e,Liquidate dal 1995,2014,53.96
-e,Liquidate dal 1995,2015,55.36
-e,Liquidate dal 1995,2016,56.32
-e,Liquidate dal 1995,2017,57.02
-e,Liquidate dal 1995,2018,58.28
-e,Liquidate dal 1995,2019,59.5
-e,Liquidate dal 1995,2020,60.76
-e,Liquidate dal 1995,2021,59.93
-e,Liquidate dal 1995,2022,57.65
-e,Liquidate dal 1995,2023,58.76
-e,Liquidate dal 1995,2024,59.71
-e,Liquidate dal 1995,2025,59.68
+e,Liquidate tra il 1981 e il 1994,1995,47.95
+e,Liquidate tra il 1981 e il 1994,1996,47.92
+e,Liquidate tra il 1981 e il 1994,1997,48.1
+e,Liquidate tra il 1981 e il 1994,1998,47.2
+e,Liquidate tra il 1981 e il 1994,1999,46.47
+e,Liquidate tra il 1981 e il 1994,2000,45.25
+e,Liquidate tra il 1981 e il 1994,2001,44.36
+e,Liquidate tra il 1981 e il 1994,2002,43.62
+e,Liquidate tra il 1981 e il 1994,2003,42.45
+e,Liquidate tra il 1981 e il 1994,2004,41.46
+e,Liquidate tra il 1981 e il 1994,2005,40.34
+e,Liquidate tra il 1981 e il 1994,2006,38.99
+e,Liquidate tra il 1981 e il 1994,2007,37.81
+e,Liquidate tra il 1981 e il 1994,2008,36.1
+e,Liquidate tra il 1981 e il 1994,2009,35.52
+e,Liquidate tra il 1981 e il 1994,2010,34.03
+e,Liquidate tra il 1981 e il 1994,2011,32.49
+e,Liquidate tra il 1981 e il 1994,2012,30.84
+e,Liquidate tra il 1981 e il 1994,2013,29.74
+e,Liquidate tra il 1981 e il 1994,2014,28.51
+e,Liquidate tra il 1981 e il 1994,2015,26.92
+e,Liquidate tra il 1981 e il 1994,2016,25.29
+e,Liquidate tra il 1981 e il 1994,2017,23.38
+e,Liquidate tra il 1981 e il 1994,2018,21.7
+e,Liquidate tra il 1981 e il 1994,2019,20.18
+e,Liquidate tra il 1981 e il 1994,2020,18.61
+e,Liquidate tra il 1981 e il 1994,2021,16.57
+e,Liquidate tra il 1981 e il 1994,2022,14.47
+e,Liquidate tra il 1981 e il 1994,2023,13.24
+e,Liquidate tra il 1981 e il 1994,2024,12.14
+e,Liquidate tra il 1981 e il 1994,2025,10.87
+e,Liquidate dal 1995,1995,2.63
+e,Liquidate dal 1995,1996,7.77
+e,Liquidate dal 1995,1997,12.23
+e,Liquidate dal 1995,1998,14.59
+e,Liquidate dal 1995,1999,17.48
+e,Liquidate dal 1995,2000,19.55
+e,Liquidate dal 1995,2001,22.31
+e,Liquidate dal 1995,2002,24.9
+e,Liquidate dal 1995,2003,28.27
+e,Liquidate dal 1995,2004,31.6
+e,Liquidate dal 1995,2005,34.41
+e,Liquidate dal 1995,2006,37.94
+e,Liquidate dal 1995,2007,41.5
+e,Liquidate dal 1995,2008,44.41
+e,Liquidate dal 1995,2009,47.53
+e,Liquidate dal 1995,2010,49.75
+e,Liquidate dal 1995,2011,50.98
+e,Liquidate dal 1995,2012,51.85
+e,Liquidate dal 1995,2013,52.98
+e,Liquidate dal 1995,2014,53.98
+e,Liquidate dal 1995,2015,55.42
+e,Liquidate dal 1995,2016,56.42
+e,Liquidate dal 1995,2017,57.15
+e,Liquidate dal 1995,2018,58.44
+e,Liquidate dal 1995,2019,59.71
+e,Liquidate dal 1995,2020,61.07
+e,Liquidate dal 1995,2021,60.26
+e,Liquidate dal 1995,2022,57.97
+e,Liquidate dal 1995,2023,59.09
+e,Liquidate dal 1995,2024,60.08
+e,Liquidate dal 1995,2025,60.08
 e,Casse dei professionisti e Fondo clero,1995,0.55
 e,Casse dei professionisti e Fondo clero,1996,0.59
 e,Casse dei professionisti e Fondo clero,1997,0.64
@@ -131,49 +131,49 @@ f,Dipendenti privati,2010,36.89
 f,Dipendenti privati,2011,36.33
 f,Dipendenti privati,2012,35.63
 f,Dipendenti privati,2013,35.34
-f,Dipendenti privati,2014,35.05
-f,Dipendenti privati,2015,34.59
-f,Dipendenti privati,2016,33.96
-f,Dipendenti privati,2017,33.14
-f,Dipendenti privati,2018,32.49
-f,Dipendenti privati,2019,31.83
-f,Dipendenti privati,2020,31.26
-f,Dipendenti privati,2021,29.6
-f,Dipendenti privati,2022,27.49
-f,Dipendenti privati,2023,27.19
-f,Dipendenti privati,2024,26.62
-f,Dipendenti privati,2025,25.91
-f,Dipendenti pubblici,1995,9.55
-f,Dipendenti pubblici,1996,10.74
-f,Dipendenti pubblici,1997,12.13
-f,Dipendenti pubblici,1998,12.55
-f,Dipendenti pubblici,1999,13.13
-f,Dipendenti pubblici,2000,13.47
-f,Dipendenti pubblici,2001,13.79
-f,Dipendenti pubblici,2002,14.22
-f,Dipendenti pubblici,2003,14.66
-f,Dipendenti pubblici,2004,15.12
-f,Dipendenti pubblici,2005,15.56
-f,Dipendenti pubblici,2006,16.31
-f,Dipendenti pubblici,2007,17.5
-f,Dipendenti pubblici,2008,17.92
-f,Dipendenti pubblici,2009,19.21
-f,Dipendenti pubblici,2010,19.76
-f,Dipendenti pubblici,2011,20.19
-f,Dipendenti pubblici,2012,20.31
-f,Dipendenti pubblici,2013,20.18
-f,Dipendenti pubblici,2014,20.1
-f,Dipendenti pubblici,2015,20.33
-f,Dipendenti pubblici,2016,20.42
-f,Dipendenti pubblici,2017,20.2
-f,Dipendenti pubblici,2018,20.48
-f,Dipendenti pubblici,2019,20.89
-f,Dipendenti pubblici,2020,21.18
-f,Dipendenti pubblici,2021,20.64
-f,Dipendenti pubblici,2022,19.35
-f,Dipendenti pubblici,2023,19.66
-f,Dipendenti pubblici,2024,20.49
-f,Dipendenti pubblici,2025,20.45
+f,Dipendenti privati,2014,35.06
+f,Dipendenti privati,2015,34.64
+f,Dipendenti privati,2016,34.04
+f,Dipendenti privati,2017,33.25
+f,Dipendenti privati,2018,32.61
+f,Dipendenti privati,2019,32.01
+f,Dipendenti privati,2020,31.51
+f,Dipendenti privati,2021,29.87
+f,Dipendenti privati,2022,27.74
+f,Dipendenti privati,2023,27.44
+f,Dipendenti privati,2024,26.87
+f,Dipendenti privati,2025,26.15
+f,Dipendenti pubblici,1995,9.58
+f,Dipendenti pubblici,1996,10.78
+f,Dipendenti pubblici,1997,12.18
+f,Dipendenti pubblici,1998,12.6
+f,Dipendenti pubblici,1999,13.18
+f,Dipendenti pubblici,2000,13.52
+f,Dipendenti pubblici,2001,13.85
+f,Dipendenti pubblici,2002,14.28
+f,Dipendenti pubblici,2003,14.72
+f,Dipendenti pubblici,2004,15.19
+f,Dipendenti pubblici,2005,15.62
+f,Dipendenti pubblici,2006,16.38
+f,Dipendenti pubblici,2007,17.57
+f,Dipendenti pubblici,2008,17.98
+f,Dipendenti pubblici,2009,19.27
+f,Dipendenti pubblici,2010,19.81
+f,Dipendenti pubblici,2011,20.23
+f,Dipendenti pubblici,2012,20.34
+f,Dipendenti pubblici,2013,20.22
+f,Dipendenti pubblici,2014,20.14
+f,Dipendenti pubblici,2015,20.36
+f,Dipendenti pubblici,2016,20.45
+f,Dipendenti pubblici,2017,20.24
+f,Dipendenti pubblici,2018,20.52
+f,Dipendenti pubblici,2019,20.93
+f,Dipendenti pubblici,2020,21.24
+f,Dipendenti pubblici,2021,20.71
+f,Dipendenti pubblici,2022,19.41
+f,Dipendenti pubblici,2023,19.72
+f,Dipendenti pubblici,2024,20.6
+f,Dipendenti pubblici,2025,20.58
 f,Artigiani,1995,3.87
 f,Artigiani,1996,5.02
 f,Artigiani,1997,5.7
@@ -195,16 +195,16 @@ f,Artigiani,2012,11.01
 f,Artigiani,2013,11.22
 f,Artigiani,2014,11.31
 f,Artigiani,2015,11.4
-f,Artigiani,2016,11.41
-f,Artigiani,2017,11.41
-f,Artigiani,2018,11.44
-f,Artigiani,2019,11.44
-f,Artigiani,2020,11.42
-f,Artigiani,2021,11.13
-f,Artigiani,2022,10.71
-f,Artigiani,2023,10.66
-f,Artigiani,2024,10.48
-f,Artigiani,2025,10.24
+f,Artigiani,2016,11.42
+f,Artigiani,2017,11.42
+f,Artigiani,2018,11.45
+f,Artigiani,2019,11.45
+f,Artigiani,2020,11.44
+f,Artigiani,2021,11.15
+f,Artigiani,2022,10.73
+f,Artigiani,2023,10.68
+f,Artigiani,2024,10.5
+f,Artigiani,2025,10.26
 f,Commercianti,1995,2.88
 f,Commercianti,1996,3.22
 f,Commercianti,1997,3.49
@@ -267,7 +267,7 @@ f,Coltivatori diretti,2022,7.19
 f,Coltivatori diretti,2023,6.98
 f,Coltivatori diretti,2024,6.69
 f,Coltivatori diretti,2025,6.36
-f,"Gestione separata, Fondo clero e casse",1995,0.54
+f,"Gestione separata, Fondo clero e casse",1995,0.55
 f,"Gestione separata, Fondo clero e casse",1996,0.59
 f,"Gestione separata, Fondo clero e casse",1997,0.64
 f,"Gestione separata, Fondo clero e casse",1998,0.63
@@ -291,7 +291,7 @@ f,"Gestione separata, Fondo clero e casse",2015,1.52
 f,"Gestione separata, Fondo clero e casse",2016,1.59
 f,"Gestione separata, Fondo clero e casse",2017,1.64
 f,"Gestione separata, Fondo clero e casse",2018,1.7
-f,"Gestione separata, Fondo clero e casse",2019,1.82
+f,"Gestione separata, Fondo clero e casse",2019,1.81
 f,"Gestione separata, Fondo clero e casse",2020,1.91
 f,"Gestione separata, Fondo clero e casse",2021,1.98
 f,"Gestione separata, Fondo clero e casse",2022,1.96
