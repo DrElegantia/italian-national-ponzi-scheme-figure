@@ -6,15 +6,15 @@ G,Anticipate,Dipendenti privati,1998,22.21
 G,Anticipate,Dipendenti privati,1999,18.48
 G,Anticipate,Dipendenti privati,2000,13.66
 G,Anticipate,Dipendenti privati,2001,14.49
-G,Anticipate,Dipendenti privati,2002,16.31
-G,Anticipate,Dipendenti privati,2003,15.82
-G,Anticipate,Dipendenti privati,2004,16.28
-G,Anticipate,Dipendenti privati,2005,7.41
-G,Anticipate,Dipendenti privati,2006,11.7
-G,Anticipate,Dipendenti privati,2007,7.34
-G,Anticipate,Dipendenti privati,2008,9.56
-G,Anticipate,Dipendenti privati,2009,6.34
-G,Anticipate,Dipendenti privati,2010,8.71
+G,Anticipate,Dipendenti privati,2002,14.95
+G,Anticipate,Dipendenti privati,2003,14.22
+G,Anticipate,Dipendenti privati,2004,15.02
+G,Anticipate,Dipendenti privati,2005,7.58
+G,Anticipate,Dipendenti privati,2006,11.75
+G,Anticipate,Dipendenti privati,2007,7.41
+G,Anticipate,Dipendenti privati,2008,9.25
+G,Anticipate,Dipendenti privati,2009,6.38
+G,Anticipate,Dipendenti privati,2010,8.73
 G,Anticipate,Dipendenti privati,2011,8.89
 G,Anticipate,Dipendenti privati,2012,12.48
 G,Anticipate,Dipendenti privati,2013,14.63
@@ -68,17 +68,17 @@ G,Anticipate,Artigiani,1998,61.43
 G,Anticipate,Artigiani,1999,58.67
 G,Anticipate,Artigiani,2000,55.89
 G,Anticipate,Artigiani,2001,55.4
-G,Anticipate,Artigiani,2002,55.42
-G,Anticipate,Artigiani,2003,54.07
-G,Anticipate,Artigiani,2004,53.04
-G,Anticipate,Artigiani,2005,48.49
-G,Anticipate,Artigiani,2006,48.66
-G,Anticipate,Artigiani,2007,45.97
-G,Anticipate,Artigiani,2008,45.24
-G,Anticipate,Artigiani,2009,42.87
-G,Anticipate,Artigiani,2010,42.05
+G,Anticipate,Artigiani,2002,55.0
+G,Anticipate,Artigiani,2003,53.56
+G,Anticipate,Artigiani,2004,52.63
+G,Anticipate,Artigiani,2005,48.42
+G,Anticipate,Artigiani,2006,48.64
+G,Anticipate,Artigiani,2007,46.09
+G,Anticipate,Artigiani,2008,45.23
+G,Anticipate,Artigiani,2009,42.89
+G,Anticipate,Artigiani,2010,42.07
 G,Anticipate,Artigiani,2011,41.21
-G,Anticipate,Artigiani,2012,42.24
+G,Anticipate,Artigiani,2012,42.26
 G,Anticipate,Artigiani,2013,42.74
 G,Anticipate,Artigiani,2014,42.82
 G,Anticipate,Artigiani,2015,41.3
@@ -123,12 +123,12 @@ G,Anticipate,Commercianti,2022,29.06
 G,Anticipate,Commercianti,2023,30.81
 G,Anticipate,Commercianti,2024,31.84
 G,Anticipate,Commercianti,2025,31.34
-G,Vecchiaia,Dipendenti privati,1995,20.59
-G,Vecchiaia,Dipendenti privati,1996,17.92
-G,Vecchiaia,Dipendenti privati,1997,13.52
+G,Vecchiaia,Dipendenti privati,1995,20.63
+G,Vecchiaia,Dipendenti privati,1996,17.96
+G,Vecchiaia,Dipendenti privati,1997,13.54
 G,Vecchiaia,Dipendenti privati,1998,11.62
 G,Vecchiaia,Dipendenti privati,1999,6.52
-G,Vecchiaia,Dipendenti privati,2000,0.14
+G,Vecchiaia,Dipendenti privati,2000,0.11
 G,Vecchiaia,Dipendenti privati,2001,1.14
 G,Vecchiaia,Dipendenti privati,2002,0.86
 G,Vecchiaia,Dipendenti privati,2003,-0.04
@@ -185,12 +185,12 @@ G,Vecchiaia,Fondi speciali,2022,2.53
 G,Vecchiaia,Fondi speciali,2023,7.83
 G,Vecchiaia,Fondi speciali,2024,13.44
 G,Vecchiaia,Fondi speciali,2025,11.12
-G,Vecchiaia,Artigiani,1995,60.71
-G,Vecchiaia,Artigiani,1996,59.68
-G,Vecchiaia,Artigiani,1997,57.57
-G,Vecchiaia,Artigiani,1998,55.92
-G,Vecchiaia,Artigiani,1999,53.14
-G,Vecchiaia,Artigiani,2000,49.57
+G,Vecchiaia,Artigiani,1995,60.53
+G,Vecchiaia,Artigiani,1996,59.58
+G,Vecchiaia,Artigiani,1997,57.49
+G,Vecchiaia,Artigiani,1998,55.87
+G,Vecchiaia,Artigiani,1999,53.11
+G,Vecchiaia,Artigiani,2000,49.56
 G,Vecchiaia,Artigiani,2001,48.6
 G,Vecchiaia,Artigiani,2002,47.37
 G,Vecchiaia,Artigiani,2003,45.65
@@ -258,9 +258,9 @@ H,Anticipate,Pensione di legge,2002,70.09
 H,Anticipate,Pensione di legge,2003,71.73
 H,Anticipate,Pensione di legge,2004,72.78
 H,Anticipate,Pensione di legge,2005,71.91
-H,Anticipate,Pensione di legge,2006,72.7
+H,Anticipate,Pensione di legge,2006,72.63
 H,Anticipate,Pensione di legge,2007,71.3
-H,Anticipate,Pensione di legge,2008,73.49
+H,Anticipate,Pensione di legge,2008,73.2
 H,Anticipate,Pensione di legge,2009,74.1
 H,Anticipate,Pensione di legge,2010,75.44
 H,Anticipate,Pensione di legge,2011,75.89
@@ -285,15 +285,15 @@ H,Anticipate,Pensione pagata dai contributi,1998,53.76
 H,Anticipate,Pensione pagata dai contributi,1999,55.7
 H,Anticipate,Pensione pagata dai contributi,2000,58.14
 H,Anticipate,Pensione pagata dai contributi,2001,59.34
-H,Anticipate,Pensione pagata dai contributi,2002,58.62
-H,Anticipate,Pensione pagata dai contributi,2003,60.38
-H,Anticipate,Pensione pagata dai contributi,2004,60.96
-H,Anticipate,Pensione pagata dai contributi,2005,66.55
-H,Anticipate,Pensione pagata dai contributi,2006,64.19
-H,Anticipate,Pensione pagata dai contributi,2007,66.07
-H,Anticipate,Pensione pagata dai contributi,2008,66.47
-H,Anticipate,Pensione pagata dai contributi,2009,69.41
-H,Anticipate,Pensione pagata dai contributi,2010,68.87
+H,Anticipate,Pensione pagata dai contributi,2002,59.57
+H,Anticipate,Pensione pagata dai contributi,2003,61.53
+H,Anticipate,Pensione pagata dai contributi,2004,61.88
+H,Anticipate,Pensione pagata dai contributi,2005,66.42
+H,Anticipate,Pensione pagata dai contributi,2006,64.1
+H,Anticipate,Pensione pagata dai contributi,2007,66.02
+H,Anticipate,Pensione pagata dai contributi,2008,66.43
+H,Anticipate,Pensione pagata dai contributi,2009,69.38
+H,Anticipate,Pensione pagata dai contributi,2010,68.85
 H,Anticipate,Pensione pagata dai contributi,2011,69.11
 H,Anticipate,Pensione pagata dai contributi,2012,68.83
 H,Anticipate,Pensione pagata dai contributi,2013,67.17
