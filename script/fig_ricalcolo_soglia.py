@@ -42,10 +42,10 @@ salva(fig, "fig_ricalcolo_esempi", fonte="esempi costruiti per illustrare la reg
 # --- Figura 2: risparmio per soglia e gestione ------------------------------
 soglie = ["1.530\n(mediana)", "2.500", "3.000", "4.000", "5.000"]
 fpld = [8.5, 3.5, 1.9, 0.6, 0.2]
-pubb = [8.5, 4.1, 2.0, 0.9, 0.6]
+pubb = [9.2, 5.2, 3.0, 1.9, 1.4]
 art = [2.7, 0.6, 0.2, 0.0, 0.0]
 com = [2.1, 0.7, 0.4, 0.1, 0.0]
-tot = [21.8, 8.9, 4.5, 1.7, 0.9]
+tot = [22.5, 10.0, 5.6, 2.6, 1.7]
 fig, ax = nuova_figura("Risparmio annuo a regime del ricalcolo\nper soglia di salvaguardia (miliardi di euro)")
 x = np.arange(len(soglie)); base = np.zeros(len(soglie))
 for serie, nome, col in [(fpld, "Dipendenti privati", GRIGI[0]), (pubb, "Dipendenti pubblici", GRIGI[2]),
@@ -61,5 +61,5 @@ ax.grid(axis="x", visible=False)
 ax.legend(loc="upper right", frameon=False)
 salva(fig, "fig_ricalcolo_risparmio",
       fonte="elaborazione su dati INPS (osservatori statistici).",
-      nota="Pensioni liquidate dal 1995 (spesa 223 miliardi), fondi speciali\ncompresi; soglia applicata alla singola pensione.")
+      nota="Pensioni liquidate dal 1995 (spesa 224 miliardi), fondi speciali\ncompresi; soglia applicata alla singola pensione.")
 print("ok")

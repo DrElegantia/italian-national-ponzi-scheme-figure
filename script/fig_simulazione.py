@@ -1,4 +1,4 @@
-"""Figure 7, 9 e 10: simulazione del lavoratore 1983-2022 (dati/fig_simulazione.csv, calcolo in fig_simulazione_risultati.json)."""
+"""Figure 10, 12 e 13: simulazione del lavoratore 1983-2022 (dati/fig_simulazione.csv, calcolo in fig_simulazione_risultati.json)."""
 import sys, csv, json; sys.path.insert(0, sys.path[0])
 from stile import nuova_figura, salva, GRIGI, it
 from pathlib import Path

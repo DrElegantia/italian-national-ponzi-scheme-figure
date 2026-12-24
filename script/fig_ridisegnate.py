@@ -1,19 +1,11 @@
-"""Ridisegna nello stile del libro le figure rimaste in formato originale (stipendio, PVR, espatri, premio laurea).
-I valori di stipendio ed espatri sono misurati sui grafici della prima edizione (dati/fig_stipendio.csv, dati/fig_espatri.csv)."""
+"""Ridisegna nello stile del libro le figure rimaste in formato originale (PVR, espatri, premio laurea).
+I valori degli espatri sono misurati sul grafico della prima edizione (dati/fig_espatri.csv)."""
 import sys, csv; sys.path.insert(0, sys.path[0])
 from stile import nuova_figura, salva, GRIGI, it
 from pathlib import Path
 from matplotlib.ticker import FuncFormatter
 D = Path(__file__).parent.parent / "dati"
 rd = lambda n: list(csv.DictReader(open(D / n)))
-
-# Stipendio simulato
-r = rd("fig_stipendio.csv"); x = [int(a["anno"]) for a in r]; y = [float(a["indice"]) for a in r]
-fig, ax = nuova_figura("Simulazione: andamento dello\nstipendio, indice 1983 = 100")
-ax.plot(x, y, color=GRIGI[0], lw=1.8)
-ax.set_xticks([1983, 1990, 2000, 2010, 2022]); ax.set_ylim(0, 400); ax.set_ylabel("Indice (1983 = 100)")
-ax.annotate(it(y[-1]), (x[-1], y[-1]), textcoords="offset points", xytext=(-4, 6), ha="right", fontsize=7.5)
-salva(fig, "fig_stipendio", fonte="simulazione dell'autore: retribuzioni del comparto\nindustriale (valori della prima edizione).")
 
 # PVR
 r = rd("fig_pvr.csv"); eta = [a["eta"] for a in r]; v = [int(a["pvr"]) for a in r]
