@@ -464,37 +464,37 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 2023,Casse dei liberi professionisti,CNPR (ragionieri),non ripartito,0.0721,0.1724,0.0739
 2024,Casse dei liberi professionisti,CNPR (ragionieri),non ripartito,0.078,0.1865,0.0792
 2025,Casse dei liberi professionisti,CNPR (ragionieri),non ripartito,0.078,0.1865,0.078
-1995,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.0655,0.1257,0.1208
-1996,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.0743,0.1425,0.1316
-1997,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.0831,0.1594,0.1443
-1998,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.0931,0.1785,0.1585
-1999,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.103,0.1976,0.1726
-2000,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1115,0.2139,0.1822
-2001,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1217,0.2335,0.1935
-2002,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1325,0.2542,0.2056
-2003,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1441,0.2763,0.2177
-2004,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1558,0.2989,0.2304
-2005,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1694,0.325,0.2456
-2006,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1868,0.3583,0.2652
-2007,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1999,0.3833,0.2787
-2008,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.209,0.4009,0.282
-2009,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2202,0.4224,0.2948
-2010,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2314,0.4438,0.3051
-2011,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.238,0.4566,0.3054
-2012,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2492,0.4779,0.3103
-2013,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2638,0.5061,0.3245
-2014,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2774,0.532,0.3404
-2015,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2845,0.5457,0.349
-2016,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2929,0.5618,0.3596
-2017,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2981,0.5717,0.3615
-2018,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3047,0.5845,0.3655
-2019,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3203,0.6143,0.3818
-2020,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3245,0.6225,0.3874
-2021,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3316,0.636,0.3885
-2022,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3462,0.664,0.3749
-2023,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3829,0.7345,0.3926
-2024,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.4156,0.7972,0.4219
-2025,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.4156,0.7972,0.4156
+1995,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.0662,0.1257,0.122
+1996,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.075,0.1425,0.1329
+1997,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.0839,0.1594,0.1458
+1998,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.094,0.1785,0.1601
+1999,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.104,0.1976,0.1743
+2000,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1126,0.2139,0.184
+2001,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1229,0.2335,0.1954
+2002,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1338,0.2542,0.2076
+2003,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1455,0.2763,0.2198
+2004,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1574,0.2989,0.2326
+2005,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1711,0.325,0.248
+2006,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.1886,0.3583,0.2678
+2007,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2018,0.3833,0.2814
+2008,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2111,0.4009,0.2848
+2009,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2224,0.4224,0.2977
+2010,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2336,0.4438,0.3081
+2011,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2404,0.4566,0.3084
+2012,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2516,0.4779,0.3133
+2013,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2664,0.5061,0.3278
+2014,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2801,0.532,0.3437
+2015,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2873,0.5457,0.3524
+2016,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.2958,0.5618,0.3631
+2017,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.301,0.5717,0.3651
+2018,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3077,0.5845,0.3691
+2019,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3234,0.6143,0.3855
+2020,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3277,0.6225,0.3912
+2021,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3348,0.636,0.3923
+2022,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3496,0.664,0.3786
+2023,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.3867,0.7345,0.3965
+2024,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.4197,0.7972,0.4261
+2025,Casse dei liberi professionisti,Cassa Forense,non ripartito,0.4197,0.7972,0.4197
 1995,Casse dei liberi professionisti,ENPAB (biologi),non ripartito,0.0,0.0,0.0
 1996,Casse dei liberi professionisti,ENPAB (biologi),non ripartito,0.0,0.0,0.0
 1997,Casse dei liberi professionisti,ENPAB (biologi),non ripartito,0.0,0.0,0.0
@@ -963,34 +963,34 @@ anno,gruppo,gestione,decorrenze,scoperto_mld_correnti,spesa_mld_correnti,scopert
 1995,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0438,0.0712,0.0807
 1996,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0491,0.0798,0.0871
 1997,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0561,0.0911,0.0974
-1998,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0589,0.0957,0.1002
+1998,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0589,0.0957,0.1003
 1999,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0642,0.1044,0.1076
 2000,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0668,0.1086,0.1092
-2001,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0717,0.1165,0.1139
+2001,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0717,0.1165,0.114
 2002,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0792,0.1287,0.1229
-2003,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0832,0.1352,0.1257
-2004,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0894,0.1453,0.1322
-2005,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0941,0.153,0.1365
+2003,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0832,0.1352,0.1258
+2004,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0895,0.1453,0.1323
+2005,Casse dei liberi professionisti,Inarcassa,non ripartito,0.0942,0.153,0.1365
 2006,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1001,0.1626,0.1421
-2007,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1071,0.1741,0.1494
+2007,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1072,0.1741,0.1494
 2008,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1168,0.1898,0.1576
-2009,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1302,0.2116,0.1744
+2009,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1303,0.2116,0.1744
 2010,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1403,0.2279,0.185
 2011,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1541,0.2504,0.1977
-2012,Casse dei liberi professionisti,Inarcassa,non ripartito,0.176,0.2861,0.2192
-2013,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2023,0.3288,0.2489
-2014,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2316,0.3764,0.2842
+2012,Casse dei liberi professionisti,Inarcassa,non ripartito,0.1761,0.2861,0.2193
+2013,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2024,0.3288,0.249
+2014,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2317,0.3764,0.2843
 2015,Casse dei liberi professionisti,Inarcassa,non ripartito,0.251,0.4078,0.3079
-2016,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2703,0.4393,0.3319
-2017,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2882,0.4683,0.3495
+2016,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2704,0.4393,0.332
+2017,Casse dei liberi professionisti,Inarcassa,non ripartito,0.2882,0.4683,0.3496
 2018,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3085,0.5013,0.37
-2019,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3304,0.5369,0.3938
-2020,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3503,0.5693,0.4182
-2021,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3682,0.5984,0.4315
-2022,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3816,0.6202,0.4133
-2023,Casse dei liberi professionisti,Inarcassa,non ripartito,0.4132,0.6714,0.4236
-2024,Casse dei liberi professionisti,Inarcassa,non ripartito,0.4132,0.6714,0.4195
-2025,Casse dei liberi professionisti,Inarcassa,non ripartito,0.4132,0.6714,0.4132
+2019,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3305,0.5369,0.3939
+2020,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3504,0.5693,0.4183
+2021,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3683,0.5984,0.4316
+2022,Casse dei liberi professionisti,Inarcassa,non ripartito,0.3817,0.6202,0.4134
+2023,Casse dei liberi professionisti,Inarcassa,non ripartito,0.4133,0.6714,0.4237
+2024,Casse dei liberi professionisti,Inarcassa,non ripartito,0.4133,0.6714,0.4196
+2025,Casse dei liberi professionisti,Inarcassa,non ripartito,0.4133,0.6714,0.4133
 1995,Coltivatori diretti,Coltivatori diretti,1981-1994,2.0665,2.3193,3.8085
 1996,Coltivatori diretti,Coltivatori diretti,1981-1994,2.1603,2.4245,3.8279
 1997,Coltivatori diretti,Coltivatori diretti,1981-1994,2.2246,2.4967,3.8629
