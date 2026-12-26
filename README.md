@@ -1,5 +1,9 @@
 # Figure del libro «Italian National Ponzi Scheme. L'inverno sta arrivando»
 
+> **Il libro: [Italian National Ponzi Scheme. L'inverno sta arrivando](https://link.amazon/B0bCuPbQ5)**, di Umberto Bertonelli, su Amazon (link affiliato).
+>
+> **Sostieni questo lavoro:** [abbonati al canale YouTube EconomiaItalia](https://www.youtube.com/channel/UCq5fU1zDj0KcdWM6wjI0jhA/join) · [fai una donazione con PayPal](https://paypal.me/appuntiUAB) · [iscriviti alla newsletter](https://newsletter.umbertobertonelli.it)
+
 In questo repository trovi le 43 figure del libro (45 immagini in tutto, perché le figure 35 e 36 hanno due pannelli), insieme agli script Python per generarle e ai dati di partenza. Ogni figura riporta la fonte in calce; nella maggior parte dei file in `dati/` è indicata anche la fonte dei singoli valori (documento e tabella, oppure codice del dataset e data di scarico).
 
 ## Struttura
