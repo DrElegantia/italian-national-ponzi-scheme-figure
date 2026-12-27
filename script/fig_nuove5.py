@@ -77,7 +77,7 @@ for yr in (2014, 2019, 2024):
 ax.set_xlim(2013.3, 2025.7); ax.set_ylim(0.8, 2.2); ax.set_xticks(range(2014, 2026, 2))
 ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: it(v, 1) + "%"))
 ax.legend(loc="upper left", frameon=False)
-salva(fig, "fig_difesa", fonte="NATO, The Secretary General's Annual Report 2025, tab. 3\n(prezzi 2021); Eurostat, gov_10a_exp (GF02) e nama_10_gdp.",
+salva(fig, "fig_difesa", fonte="NATO, Defence Expenditure of NATO Countries (2014-2026),\nluglio 2026, tab. 3 (prezzi 2021); Eurostat, gov_10a_exp (GF02) e nama_10_gdp.",
       nota="Dato NATO 2025 stimato; COFOG 2025 non ancora pubblicato.")
 
 # 5. Manager per età
@@ -89,7 +89,7 @@ fig, (a1, a2) = nuova_figura("Dirigenti e manager per età, 2025\n(% del totale)
 for ax, vals, tit in [(a1, o, "50 anni e più"), (a2, u, "Meno di 40 anni")]:
     cols = [GRIGI[0] if n == "Italia" else GRIGI[3] for n in p]
     ax.barh(p, vals, color=cols, edgecolor=GRIGI[0], linewidth=0.4, height=0.6)
-    for yy, xx in zip(p, vals): ax.text(xx + 0.9, yy, it(xx, 1), va="center", fontsize=7)
+    for yy, xx in enumerate(vals): ax.text(xx + 0.9, yy, it(xx, 1), va="center", fontsize=7)
     ax.set_title(tit, fontsize=8, loc="left", fontweight="normal")
     ax.set_xlim(0, 65); ax.grid(axis="y", visible=False); ax.tick_params(axis="y", length=0)
 salva(fig, "fig_manager", fonte="Eurostat, lfsa_egais, ISCO-08 OC1 (dirigenti e manager),\noccupati di 15 anni e più.")
