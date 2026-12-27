@@ -77,7 +77,7 @@ for yr in (2014, 2019, 2024):
 ax.set_xlim(2013.3, 2025.7); ax.set_ylim(0.8, 2.2); ax.set_xticks(range(2014, 2026, 2))
 ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: it(v, 1) + "%"))
 ax.legend(loc="upper left", frameon=False)
-salva(fig, "fig_difesa", fonte="NATO, Defence Expenditure of NATO Countries (2014-2026),\nluglio 2026, tab. 3 (prezzi 2021); Eurostat, gov_10a_exp (GF02) e nama_10_gdp.",
+salva(fig, "fig_difesa", fonte="NATO, Defence Investment of NATO Countries (2014-2026),\nluglio 2026, tab. 3 (prezzi 2021); Eurostat, gov_10a_exp (GF02) e nama_10_gdp.",
       nota="Dato NATO 2025 stimato; COFOG 2025 non ancora pubblicato.")
 
 # 5. Manager per età
